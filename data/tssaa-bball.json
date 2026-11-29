@@ -1,1 +1,38 @@
-PLACEHOLDER
+{
+  "asOf": "2026-11-28 07:31 PM CST",
+  "sport": "basketball",
+  "girls": {
+    "games": [
+      {
+        "id": "910701",
+        "date": "11-28-2026",
+        "status": "11:00 AM",
+        "away": "Hutchison School",
+        "home": "Independence (MS)",
+        "as": "",
+        "hs": "",
+        "ar": "2-1",
+        "hr": "",
+        "aid": "255",
+        "hid": "13324"
+      },
+      {
+        "id": "899351",
+        "date": "11-28-2026",
+        "status": "Final",
+        "away": "Coalfield",
+        "home": "Morristown East",
+        "as": "49",
+        "hs": "67",
+        "ar": "1-4",
+        "hr": "5-1",
+        "aid": "82",
+        "hid": "351",
+        "region": "DIVISION I · DISTRICT 1"
+      }
+    ]
+  },
+  "boys": {
+    "games": []
+  }
+}
