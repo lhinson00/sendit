@@ -1,1 +1,39 @@
-PLACEHOLDER
+{
+  "asOf": "2026-11-30 09:40 PM CST",
+  "sport": "basketball",
+  "girls": {
+    "games": [
+      {
+        "id": "g001",
+        "date": "11-30-2026",
+        "status": "Final",
+        "away": "White House",
+        "home": "Franklin-Simpson (KY)",
+        "as": "26",
+        "hs": "60"
+      },
+      {
+        "id": "g002",
+        "date": "11-30-2026",
+        "status": "Final",
+        "away": "Unicoi County",
+        "home": "Hampton",
+        "as": "53",
+        "hs": "33"
+      }
+    ]
+  },
+  "boys": {
+    "games": [
+      {
+        "id": "b001",
+        "date": "11-30-2026",
+        "status": "Final",
+        "away": "Unicoi County",
+        "home": "Hampton",
+        "as": "63",
+        "hs": "79"
+      }
+    ]
+  }
+}
