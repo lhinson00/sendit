@@ -15,16 +15,18 @@ function clean(s){
   return String(s||"").replace(/<[^>]+>/g," ").replace(/&middot;/g,"·").replace(/&/g,"&").replace(/&#39;/g,"'").replace(/&nbsp;/g," ").replace(/\s+/g," ").trim();
 }
 async function get(url){
-  const tries = [url, "https://api.allorigins.win/raw?url="+encodeURIComponent(url)];
   let last = "";
-  for(const u of tries){
+  for(let i=0;i<3;i++){
+    const ac = new AbortController();
+    const timer = setTimeout(()=>ac.abort(), 20000);
     try{
-      const res = await fetch(u, {headers:UA, redirect:"follow"});
-      if(!res.ok){ last = res.status+" "+u; continue; }
+      const res = await fetch(url, {headers:UA, redirect:"follow", signal:ac.signal});
+      if(!res.ok){ last = res.status+" "+url; continue; }
       const text = await res.text();
-      if(/eventRow/.test(text)) return text;
-      last = "no board "+u;
-    }catch(e){ last = String(e); }
+      if(/<div class="d-flex eventRow"/.test(text)) return text;
+      last = "no board "+url;
+    }catch(e){ last = String(e && e.message || e); }
+    finally{ clearTimeout(timer); }
   }
   throw new Error(last);
 }
@@ -126,6 +128,10 @@ for(const day of days){
 }
 if(!boards.length){
   console.log("no scoreboard");
+  process.exit(0);
+}
+if(days.some(d=>d.iso===todayIso) && !boards.some(b=>b.iso===todayIso && b.rows.some(r=>r.kind!=="football"))){
+  console.log("today's board did not load", todayIso);
   process.exit(0);
 }
 
