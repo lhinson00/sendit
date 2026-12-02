@@ -1,1 +1,39 @@
-PLACEHOLDER_FOR_CONTENT
+{
+  "asOf": "2026-12-01 07:30 PM CST",
+  "sport": "basketball",
+  "girls": {
+    "games": [
+      {
+        "id": "g001",
+        "date": "12-01-2026",
+        "status": "6:00 AM",
+        "away": "Greenbrier",
+        "home": "Allen County (KY)",
+        "as": "",
+        "hs": ""
+      },
+      {
+        "id": "g002",
+        "date": "12-01-2026",
+        "status": "Final",
+        "away": "Wayne County",
+        "home": "Mars Hill Bible (AL)",
+        "as": "53",
+        "hs": "70"
+      }
+    ]
+  },
+  "boys": {
+    "games": [
+      {
+        "id": "b001",
+        "date": "12-01-2026",
+        "status": "7:30 PM",
+        "away": "Greenbrier",
+        "home": "Allen County (KY)",
+        "as": "",
+        "hs": ""
+      }
+    ]
+  }
+}
