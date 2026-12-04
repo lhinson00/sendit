@@ -1,1 +1,53 @@
-PLACEHOLDER
+{
+  "asOf": "2026-12-03 07:31 PM CST",
+  "sport": "basketball",
+  "girls": {
+    "games": [
+      {
+        "id": "897501",
+        "date": "12-03-2026",
+        "status": "6:00 PM",
+        "away": "Obion County",
+        "home": "Murray (KY)",
+        "as": "",
+        "hs": "",
+        "ar": "3-2",
+        "hr": "",
+        "aid": "382",
+        "hid": "9825",
+        "region": ""
+      },
+      {
+        "id": "900416",
+        "date": "12-03-2026",
+        "status": "6:30 PM",
+        "away": "Lakeway Christian",
+        "home": "Dobyns-Bennett",
+        "as": "",
+        "hs": "",
+        "ar": "1-3",
+        "hr": "6-1",
+        "aid": "206302",
+        "hid": "114",
+        "region": "DIVISION I \u00b7 DISTRICT 1"
+      },
+      {
+        "id": "895180",
+        "date": "12-03-2026",
+        "status": "Final",
+        "away": "Chuckey-Doak",
+        "home": "North Greene",
+        "as": "52",
+        "hs": "76",
+        "ar": "4-2",
+        "hr": "5-2",
+        "aid": "70",
+        "hid": "362",
+        "region": "DIVISION I \u00b7 DISTRICT 1"
+      }
+    ]
+  },
+  "boys": {
+    "games": []
+  }
+}
