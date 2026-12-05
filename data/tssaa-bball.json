@@ -1,1 +1,6 @@
-FULL_CONTENT_HERE
+{
+  "asOf": "2026-12-04 19:31:07 CST",
+  "sport": "basketball",
+  "girls": {"games": []},
+  "boys": {"games": []}
+}
