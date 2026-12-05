@@ -1,1 +1,6 @@
-PLACEHOLDER
+{
+  "asOf": "2026-12-04 21:41:29 CST",
+  "sport": "basketball",
+  "girls": {"games": []},
+  "boys": {"games": []}
+}
