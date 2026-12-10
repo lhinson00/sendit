@@ -1,1 +1,147 @@
-PLACEHOLDER_FULL_JSON_CONTENT
+{
+  "asOf": "2026-12-09T19:32:00-06:00",
+  "sport": "basketball",
+  "girls": {
+    "games": [
+      {
+        "id": "g-12092026-1",
+        "date": "12-09-2026",
+        "status": "6:00 PM",
+        "away": "CSLA",
+        "home": "Northwest Whitfield (GA)",
+        "as": null,
+        "hs": null
+      },
+      {
+        "id": "g-12092026-2",
+        "date": "12-09-2026",
+        "status": "7:30 PM",
+        "away": "Unicoi County",
+        "home": "Sullivan East",
+        "as": null,
+        "hs": null
+      },
+      {
+        "id": "g-12092026-3",
+        "date": "12-09-2026",
+        "status": "6:00 PM",
+        "away": "Clarksville NW",
+        "home": "Kirkwood",
+        "as": null,
+        "hs": null
+      },
+      {
+        "id": "g-12092026-4",
+        "date": "12-09-2026",
+        "status": "6:00 PM",
+        "away": "Bolton",
+        "home": "Manassas",
+        "as": null,
+        "hs": null
+      },
+      {
+        "id": "g-12092026-5",
+        "date": "12-09-2026",
+        "status": "6:00 PM",
+        "away": "Wooddale",
+        "home": "City University",
+        "as": null,
+        "hs": null
+      },
+      {
+        "id": "g-12092026-6",
+        "date": "12-09-2026",
+        "status": "6:00 PM",
+        "away": "Girls Preparatory School",
+        "home": "Collegedale Academy",
+        "as": null,
+        "hs": null
+      },
+      {
+        "id": "g-12092026-7",
+        "date": "12-09-2026",
+        "status": "6:00 PM",
+        "away": "Franklin Grace",
+        "home": "Franklin Christian",
+        "as": null,
+        "hs": null
+      },
+      {
+        "id": "g-12092026-8",
+        "date": "12-09-2026",
+        "status": "4:30 PM",
+        "away": "Harpeth Hall",
+        "home": "Franklin Road Academy",
+        "as": null,
+        "hs": null
+      },
+      {
+        "id": "g-12092026-9",
+        "date": "12-09-2026",
+        "status": "Final",
+        "away": "Carroll Academy",
+        "home": "USJ",
+        "as": 16,
+        "hs": 73
+      }
+    ]
+  },
+  "boys": {
+    "games": [
+      {
+        "id": "b-12092026-1",
+        "date": "12-09-2026",
+        "status": "Scheduled",
+        "away": "Oneida",
+        "home": "Oakdale",
+        "as": null,
+        "hs": null
+      },
+      {
+        "id": "b-12092026-2",
+        "date": "12-09-2026",
+        "status": "7:30 PM",
+        "away": "Clarksville NW",
+        "home": "Kirkwood",
+        "as": null,
+        "hs": null
+      },
+      {
+        "id": "b-12092026-3",
+        "date": "12-09-2026",
+        "status": "7:15 PM",
+        "away": "Bolton",
+        "home": "Manassas",
+        "as": null,
+        "hs": null
+      },
+      {
+        "id": "b-12092026-4",
+        "date": "12-09-2026",
+        "status": "7:30 PM",
+        "away": "Wooddale",
+        "home": "City University",
+        "as": null,
+        "hs": null
+      },
+      {
+        "id": "b-12092026-5",
+        "date": "12-09-2026",
+        "status": "7:30 PM",
+        "away": "Franklin Grace",
+        "home": "Franklin Christian",
+        "as": null,
+        "hs": null
+      },
+      {
+        "id": "b-12092026-6",
+        "date": "12-09-2026",
+        "status": "4:30 PM",
+        "away": "Carroll Academy",
+        "home": "USJ",
+        "as": null,
+        "hs": null
+      }
+    ]
+  }
+}
