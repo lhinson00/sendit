@@ -1,16 +1,16 @@
 {
-  "asOf": "2026-12-09T19:32:00-06:00",
+  "asOf": "2026-12-09T21:39:00-06:00",
   "sport": "basketball",
   "girls": {
     "games": [
       {
         "id": "g-12092026-1",
         "date": "12-09-2026",
-        "status": "6:00 PM",
+        "status": "Final",
         "away": "CSLA",
         "home": "Northwest Whitfield (GA)",
-        "as": null,
-        "hs": null
+        "as": 47,
+        "hs": 66
       },
       {
         "id": "g-12092026-2",
