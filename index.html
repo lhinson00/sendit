@@ -3653,11 +3653,21 @@ function paintTnHoop(kind){
       return;
     }
     const hits=q.length<2?[]:schools.filter(s=>String(s.name||"").toLowerCase().replace(/county/g,"co").replace(/[^a-z0-9]+/g," ").includes(q)).slice(0,30);
-    host.innerHTML=pull+tabs+`<input class="yq" id="bbq" placeholder="School — Summertown, Lewis County" value="${esc(raw)}" autocomplete="off"/>`+(q.length<2?"<p class='hint' style='padding:8px 0'>Type a school.</p>":(hits.length?hits.map(s=>`<button type="button" class="bbhit" data-bb="${esc(s.id)}"><b>${esc(s.name)}</b></button>`).join(""):"<p class='hint'>No school matched.</p>"));
-    bindViews();
+    const hitsHtml=q.length<2?"<p class='hint' style='padding:8px 0'>Type a school.</p>":(hits.length?hits.map(s=>`<button type="button" class="bbhit" data-bb="${esc(s.id)}"><b>${esc(s.name)}</b></button>`).join(""):"<p class='hint'>No school matched.</p>");
+    const bindHits=root=>{ (root||host).querySelectorAll("[data-bb]").forEach(b=>b.onclick=()=>{ window[idKey]=b.dataset.bb; paintTnHoop(kind); }); };
     const box=$("bbq");
-    if(box) box.oninput=()=>{ window[qKey]=box.value; paintTnHoop(kind); };
-    host.querySelectorAll("[data-bb]").forEach(b=>b.onclick=()=>{ window[idKey]=b.dataset.bb; paintTnHoop(kind); });
+    const list=$("bbqHits");
+    if(box && list && host.contains(box) && box.dataset.kind===kind){
+      list.innerHTML=hitsHtml;
+      bindViews();
+      bindHits(list);
+      return;
+    }
+    host.innerHTML=pull+tabs+`<input class="yq" id="bbq" data-kind="${kind}" placeholder="School — Summertown, Lewis County" value="${esc(raw)}" autocomplete="off" enterkeyhint="search"/><div id="bbqHits">${hitsHtml}</div>`;
+    bindViews();
+    const fresh=$("bbq");
+    if(fresh) fresh.oninput=()=>{ window[qKey]=fresh.value; paintTnHoop(kind); };
+    bindHits($("bbqHits"));
     return;
   }
   const classes=["all","I|1A","I|2A","I|3A","I|4A","II|1A","II|2A"];
