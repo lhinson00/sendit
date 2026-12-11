@@ -1,1 +1,20 @@
-PLACEHOLDER
+{
+  "asOf": "2026-12-10T19:30:00-06:00",
+  "sport": "basketball",
+  "girls": {
+    "games": [
+      {
+        "id": "g-12102026-1",
+        "date": "12-10-2026",
+        "status": "Final",
+        "away": "Tennessee",
+        "home": "El Capitan (CA)",
+        "as": 68,
+        "hs": 30
+      }
+    ]
+  },
+  "boys": {
+    "games": []
+  }
+}
