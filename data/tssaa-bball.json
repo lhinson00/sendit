@@ -1,38 +1,36 @@
 {
-  "asOf": "2026-12-11T19:30:00-06:00",
+  "asOf": "2026-12-11T21:46:00-06:00",
   "sport": "basketball",
   "girls": {
     "games": [
-      {
-        "date": "12-11-2026",
-        "status": "6:30 PM",
-        "away": "Dobyns-Bennett",
-        "home": "A.C. Reynolds (NC)",
-        "as": null,
-        "hs": null,
-        "id": "g-12112026-1"
-      },
-      {
-        "date": "12-11-2026",
-        "status": "6:00 PM",
-        "away": "Jellico",
-        "home": "Middlesboro (KY)",
-        "as": null,
-        "hs": null,
-        "id": "g-12112026-2"
-      },
-      {
-        "date": "12-11-2026",
-        "status": "Final",
-        "away": "Tennessee",
-        "home": "Trabuco Hills (CA)",
-        "as": 54,
-        "hs": 52,
-        "id": "g-12112026-3"
-      }
+      {"date": "12-11-2026", "status": "Final", "away": "Tennessee", "home": "Trabuco Hills (CA)", "as": 54, "hs": 52, "id": "g-12112026-1"},
+      {"date": "12-11-2026", "status": "Final", "away": "Clinton", "home": "Daniel Boone", "as": 39, "hs": 49, "id": "g-12112026-2"},
+      {"date": "12-11-2026", "status": "Final", "away": "Science Hill", "home": "Elizabethton", "as": 72, "hs": 60, "id": "g-12112026-3"},
+      {"date": "12-11-2026", "status": "Final", "away": "Jefferson County", "home": "Morristown East", "as": 39, "hs": 70, "id": "g-12112026-4"},
+      {"date": "12-11-2026", "status": "Final", "away": "Sevier County", "home": "Morristown West", "as": 59, "hs": 13, "id": "g-12112026-5"},
+      {"date": "12-11-2026", "status": "Final", "away": "Grainger", "home": "Cumberland Gap", "as": 67, "hs": 34, "id": "g-12112026-6"},
+      {"date": "12-11-2026", "status": "Final", "away": "Cosby", "home": "Pigeon Forge", "as": 51, "hs": 63, "id": "g-12112026-7"},
+      {"date": "12-11-2026", "status": "Final", "away": "Heritage", "home": "Anderson County", "as": 54, "hs": 31, "id": "g-12112026-8"},
+      {"date": "12-11-2026", "status": "Final", "away": "McMinn County", "home": "Hardin Valley", "as": 31, "hs": 68, "id": "g-12112026-9"},
+      {"date": "12-11-2026", "status": "Final", "away": "Hendersonville", "home": "Beech", "as": 48, "hs": 35, "id": "g-12112026-10"},
+      {"date": "12-11-2026", "status": "Final", "away": "Wilson Central", "home": "Gallatin", "as": 79, "hs": 49, "id": "g-12112026-11"},
+      {"date": "12-11-2026", "status": "Final", "away": "Liberty Creek", "home": "Valor Collegiate", "as": 41, "hs": 54, "id": "g-12112026-12"}
     ]
   },
   "boys": {
-    "games": []
+    "games": [
+      {"date": "12-11-2026", "status": "Final", "away": "Sullivan East", "home": "Cloudland", "as": 72, "hs": 29, "id": "b-12112026-1"},
+      {"date": "12-11-2026", "status": "Final", "away": "Clinton", "home": "Daniel Boone", "as": 43, "hs": 45, "id": "b-12112026-2"},
+      {"date": "12-11-2026", "status": "Final", "away": "Centralia (IL)", "home": "Dobyns-Bennett", "as": 53, "hs": 63, "id": "b-12112026-3"},
+      {"date": "12-11-2026", "status": "Final", "away": "Science Hill", "home": "Elizabethton", "as": 72, "hs": 53, "id": "b-12112026-4"},
+      {"date": "12-11-2026", "status": "Final", "away": "West Ridge", "home": "Tennessee", "as": 61, "hs": 82, "id": "b-12112026-5"},
+      {"date": "12-11-2026", "status": "Final", "away": "Grainger", "home": "Cumberland Gap", "as": 49, "hs": 72, "id": "b-12112026-6"},
+      {"date": "12-11-2026", "status": "Final", "away": "Heritage", "home": "Anderson County", "as": 45, "hs": 58, "id": "b-12112026-7"},
+      {"date": "12-11-2026", "status": "Final", "away": "McMinn County", "home": "Hardin Valley", "as": 63, "hs": 56, "id": "b-12112026-8"},
+      {"date": "12-11-2026", "status": "Final", "away": "Hendersonville", "home": "Beech", "as": 42, "hs": 38, "id": "b-12112026-9"},
+      {"date": "12-11-2026", "status": "Final", "away": "Wilson Central", "home": "Gallatin", "as": 45, "hs": 50, "id": "b-12112026-10"},
+      {"date": "12-11-2026", "status": "7:30 PM", "away": "Legacy Christian", "home": "Red Boiling Springs", "as": null, "hs": null, "id": "b-12112026-11"},
+      {"date": "12-11-2026", "status": "Final", "away": "Liberty Creek", "home": "Valor Collegiate", "as": 77, "hs": 40, "id": "b-12112026-12"}
+    ]
   }
 }
