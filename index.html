@@ -633,6 +633,14 @@ button.srow{width:100%;border:0;background:transparent;color:inherit;font:inheri
 .possbar b{display:block;font-family:"Bebas Neue",sans-serif;font-size:34px;letter-spacing:.14em;line-height:.85}
 .possbar span{display:block;margin-top:3px;color:#d5d0c8;font-size:11px;letter-spacing:.16em;text-transform:uppercase}
 .court svg{width:100%;height:auto;display:block}
+.onfloor{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.onfloor h3,.floorteam{display:flex;align-items:center;gap:6px;margin:0 0 4px;color:#ff7a18;font-size:12px;letter-spacing:.12em;text-transform:uppercase;font-weight:800}
+.onfloor h3 img,.floorteam img{width:18px;height:18px;object-fit:contain}
+.floorp{display:grid;grid-template-columns:28px minmax(0,1fr) auto;gap:6px;align-items:center;width:100%;text-align:left;background:transparent;color:#fff;border:0;border-bottom:1px solid #1c1814;padding:6px 0;font:inherit}
+.floorp img{width:28px;height:28px;border-radius:50%;object-fit:cover;background:#16120e}
+.floorp b{display:block;font-size:13px;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.floorp em{display:block;font-style:normal;color:#9b9288;font-size:10px;letter-spacing:.04em}
+.floorp span{font-variant-numeric:tabular-nums;font-size:14px;font-weight:700}
 .nbacap{display:grid;grid-template-columns:62px minmax(0,1fr) auto;gap:12px;align-items:center;margin:8px 8px 0;padding:10px 12px;background:#0c0e14;border-radius:14px;box-shadow:inset 0 0 0 1px rgba(255,255,255,.08)}
 .nbacap img.face{width:62px;height:62px;border-radius:50%;object-fit:cover;background:#16120e;border:2px solid #3a2a18}
 .nbacap.make img.face{border-color:#ff7a18}
@@ -10730,6 +10738,27 @@ function renderNba(g, sum){
     const t=g.team||{};
     return `<button type="button" data-side="${i}" class="${String(i)===sideOn?"on":""}"><img alt="" src="${(t.logo)||logo(i?home:away)}"/>${t.abbreviation||""}</button>`;
   }).join("");
+  const floorOf=comp=>{
+    const tid=String((comp.team||{}).id||comp.id||"");
+    const g=groups.find(x=>String((x.team||{}).id)===tid)||{};
+    const aths=((((g.statistics)||[])[0]||{}).athletes)||[];
+    const on=aths.filter(a=>a.active && !a.didNotPlay);
+    const rows=(on.length?on:aths.filter(a=>a.starter && !a.didNotPlay)).slice(0,5);
+    return {live:on.length>0, rows};
+  };
+  const floorCard=(comp,pack)=>{
+    const rows=pack.rows.map(a=>{
+      const p=a.athlete||{};
+      const pts=(a.stats||[])[1];
+      const shot=(p.headshot&&p.headshot.href)||(p.id?("https://a.espncdn.com/i/headshots/"+sport+"/players/full/"+p.id+".png"):"");
+      const pos=(p.position&&p.position.abbreviation)||"";
+      const who=[p.jersey?("#"+p.jersey):"", p.shortName||p.displayName||""].filter(Boolean).join(" ");
+      return `<button type="button" class="floorp prow" data-pid="${p.id||""}" data-pname="${String(p.displayName||p.shortName||"").replace(/"/g,"")}"><img alt="" src="${shot}" onerror="this.style.visibility='hidden'"/><div><b>${esc(who)}</b><em>${esc(pos)}</em></div><span>${pts==null||pts===""?"—":esc(String(pts))}</span></button>`;
+    }).join("");
+    return `<div><p class="floorteam"><img alt="" src="${logo(comp)}"/>${esc(ab(comp))}</p>${rows||"<p class='hint'>No lineup posted.</p>"}</div>`;
+  };
+  const awayFloor=floorOf(away), homeFloor=floorOf(home);
+  const onfloor=(awayFloor.rows.length||homeFloor.rows.length)?`<section class="problock"><h3>${awayFloor.live||homeFloor.live?"On the floor":"Starters"}</h3><div class="onfloor">${floorCard(away,awayFloor)}${floorCard(home,homeFloor)}</div></section>`:"";
   const awayPop=!!(fresh && callPlay && callPlay.made && String(callPlay.teamId)===String(away.id));
   const homePop=!!(fresh && callPlay && callPlay.made && String(callPlay.teamId)===String(home.id));
   const hl=done?`<div id="hlPane" ${pane==="hl"?"":"hidden"}>${clips?`<div class="fieldwrap"><p class="hint">Game highlights</p><div class="clips">${clips}</div></div>`:"<p class='hint'>Highlights post after the game.</p>"}</div>`:"";
@@ -10743,6 +10772,7 @@ function renderNba(g, sum){
     </div>
     <div id="castPane" ${pane==="cast"?"":"hidden"}>
       ${court}
+      ${onfloor}
       <section class="problock"><h3>Team stats</h3>${cmp}</section>
       ${leaders}
       <section class="problock"><h3>Play-by-play</h3><ol class="espnplays">${trail||"<li><span>No plays posted yet.</span></li>"}</ol></section>
