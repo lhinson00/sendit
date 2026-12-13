@@ -1,1 +1,561 @@
-PLACEHOLDER
+{
+  "asOf": "2026-12-12T21:39:59-06:00",
+  "sport": "basketball",
+  "girls": {
+    "games": [
+      {
+        "date": "12-12-2026",
+        "status": "Final",
+        "away": "Obion County",
+        "home": "Calloway County (KY)",
+        "as": 35,
+        "hs": 68,
+        "id": "g-12122026-1"
+      },
+      {
+        "date": "12-12-2026",
+        "status": "Final",
+        "away": "Memphis Overton",
+        "home": "Jonesboro (AR)",
+        "as": 30,
+        "hs": 53,
+        "id": "g-12122026-2"
+      },
+      {
+        "date": "12-12-2026",
+        "status": "Final",
+        "away": "Tennessee",
+        "home": "Pearl City (HI)",
+        "as": 64,
+        "hs": 30,
+        "id": "g-12122026-3"
+      },
+      {
+        "date": "12-12-2026",
+        "status": "4:45 PM",
+        "away": "Daniel Boone",
+        "home": "South Laurel (KY)",
+        "as": null,
+        "hs": null,
+        "id": "g-12122026-4"
+      },
+      {
+        "date": "12-12-2026",
+        "status": "Final",
+        "away": "Cloudland",
+        "home": "Chuckey-Doak",
+        "as": 54,
+        "hs": 32,
+        "id": "g-12122026-5"
+      },
+      {
+        "date": "12-12-2026",
+        "status": "Final",
+        "away": "Hampton",
+        "home": "Happy Valley",
+        "as": 62,
+        "hs": 55,
+        "id": "g-12122026-6"
+      },
+      {
+        "date": "12-12-2026",
+        "status": "Final",
+        "away": "Rockwood",
+        "home": "Cosby",
+        "as": 41,
+        "hs": 48,
+        "id": "g-12122026-7"
+      },
+      {
+        "date": "12-12-2026",
+        "status": "3:30 PM",
+        "away": "Sullivan East",
+        "home": "Hancock County",
+        "as": null,
+        "hs": null,
+        "id": "g-12122026-8"
+      },
+      {
+        "date": "12-12-2026",
+        "status": "Final",
+        "away": "Alcoa",
+        "home": "Lenoir City",
+        "as": 65,
+        "hs": 41,
+        "id": "g-12122026-9"
+      },
+      {
+        "date": "12-12-2026",
+        "status": "Final",
+        "away": "Cherokee",
+        "home": "Cookeville",
+        "as": 63,
+        "hs": 70,
+        "id": "g-12122026-10"
+      },
+      {
+        "date": "12-12-2026",
+        "status": "Final",
+        "away": "Pearl Cohn",
+        "home": "Beech",
+        "as": 46,
+        "hs": 36,
+        "id": "g-12122026-11"
+      },
+      {
+        "date": "12-12-2026",
+        "status": "Final",
+        "away": "Eagleville",
+        "home": "Pickett County",
+        "as": 57,
+        "hs": 35,
+        "id": "g-12122026-12"
+      },
+      {
+        "date": "12-12-2026",
+        "status": "Final",
+        "away": "Huntingdon",
+        "home": "Decatur County Riverside",
+        "as": 71,
+        "hs": 29,
+        "id": "g-12122026-13"
+      },
+      {
+        "date": "12-12-2026",
+        "status": "Final",
+        "away": "Hampshire",
+        "home": "East Hickman",
+        "as": 12,
+        "hs": 67,
+        "id": "g-12122026-14"
+      },
+      {
+        "date": "12-12-2026",
+        "status": "Final",
+        "away": "Cumberland County",
+        "home": "Wayne County",
+        "as": 54,
+        "hs": 50,
+        "id": "g-12122026-15"
+      },
+      {
+        "date": "12-12-2026",
+        "status": "Final",
+        "away": "Middleton",
+        "home": "Adamsville",
+        "as": 52,
+        "hs": 53,
+        "id": "g-12122026-16"
+      },
+      {
+        "date": "12-12-2026",
+        "status": "Final",
+        "away": "Trinity Christian",
+        "home": "Haywood",
+        "as": 71,
+        "hs": 37,
+        "id": "g-12122026-17"
+      },
+      {
+        "date": "12-12-2026",
+        "status": "Final",
+        "away": "Milan",
+        "home": "Gibson County",
+        "as": 53,
+        "hs": 45,
+        "id": "g-12122026-18"
+      },
+      {
+        "date": "12-12-2026",
+        "status": "Final",
+        "away": "Jackson Christian",
+        "home": "McNairy Central",
+        "as": 67,
+        "hs": 46,
+        "id": "g-12122026-19"
+      },
+      {
+        "date": "12-12-2026",
+        "status": "6:00 PM",
+        "away": "Kingsbury",
+        "home": "Cordova",
+        "as": null,
+        "hs": null,
+        "id": "g-12122026-20"
+      },
+      {
+        "date": "12-12-2026",
+        "status": "5:00 PM",
+        "away": "Westwood",
+        "home": "Cordova",
+        "as": null,
+        "hs": null,
+        "id": "g-12122026-21"
+      },
+      {
+        "date": "12-12-2026",
+        "status": "Final",
+        "away": "Bartlett",
+        "home": "University High- Memphis",
+        "as": 71,
+        "hs": 29,
+        "id": "g-12122026-22"
+      },
+      {
+        "date": "12-12-2026",
+        "status": "3:00 PM",
+        "away": "Craigmont",
+        "home": "St. Agnes Academy",
+        "as": null,
+        "hs": null,
+        "id": "g-12122026-23"
+      },
+      {
+        "date": "12-12-2026",
+        "status": "2:00 PM",
+        "away": "Brentwood Academy",
+        "home": "Girls Preparatory School",
+        "as": null,
+        "hs": null,
+        "id": "g-12122026-24"
+      },
+      {
+        "date": "12-12-2026",
+        "status": "6:30 PM",
+        "away": "Greeneville",
+        "home": "Knoxville Webb",
+        "as": null,
+        "hs": null,
+        "id": "g-12122026-25"
+      },
+      {
+        "date": "12-12-2026",
+        "status": "Final",
+        "away": "Notre Dame",
+        "home": "CPA",
+        "as": 53,
+        "hs": 48,
+        "id": "g-12122026-26"
+      },
+      {
+        "date": "12-12-2026",
+        "status": "Final",
+        "away": "Baylor",
+        "home": "Pope John Paul II",
+        "as": 62,
+        "hs": 42,
+        "id": "g-12122026-27"
+      },
+      {
+        "date": "12-12-2026",
+        "status": "Final",
+        "away": "Kingston",
+        "home": "CAK",
+        "as": 18,
+        "hs": 67,
+        "id": "g-12122026-28"
+      },
+      {
+        "date": "12-12-2026",
+        "status": "Final",
+        "away": "David Crockett",
+        "home": "Providence Academy",
+        "as": 43,
+        "hs": 50,
+        "id": "g-12122026-29"
+      },
+      {
+        "date": "12-12-2026",
+        "status": "6:00 PM",
+        "away": "BGA",
+        "home": "Middle Tennessee Christian",
+        "as": null,
+        "hs": null,
+        "id": "g-12122026-30"
+      },
+      {
+        "date": "12-12-2026",
+        "status": "Final",
+        "away": "Franklin Road Academy",
+        "home": "Webb School",
+        "as": 52,
+        "hs": 54,
+        "id": "g-12122026-31"
+      },
+      {
+        "date": "12-12-2026",
+        "status": "Final",
+        "away": "Columbia Academy",
+        "home": "Zion Christian",
+        "as": 86,
+        "hs": 45,
+        "id": "g-12122026-32"
+      }
+    ]
+  },
+  "boys": {
+    "games": [
+      {
+        "date": "12-12-2026",
+        "status": "Final",
+        "away": "Obion County",
+        "home": "Calloway County (KY)",
+        "as": 43,
+        "hs": 66,
+        "id": "b-12122026-1"
+      },
+      {
+        "date": "12-12-2026",
+        "status": "Final",
+        "away": "Covington",
+        "home": "Central (AR)",
+        "as": 51,
+        "hs": 44,
+        "id": "b-12122026-2"
+      },
+      {
+        "date": "12-12-2026",
+        "status": "7:30 PM",
+        "away": "Smyrna",
+        "home": "Oakwood Academy (AL)",
+        "as": null,
+        "hs": null,
+        "id": "b-12122026-3"
+      },
+      {
+        "date": "12-12-2026",
+        "status": "Final",
+        "away": "Daniel Boone",
+        "home": "South Laurel (KY)",
+        "as": 51,
+        "hs": 69,
+        "id": "b-12122026-4"
+      },
+      {
+        "date": "12-12-2026",
+        "status": "Final",
+        "away": "Cloudland",
+        "home": "Chuckey-Doak",
+        "as": 33,
+        "hs": 65,
+        "id": "b-12122026-5"
+      },
+      {
+        "date": "12-12-2026",
+        "status": "Final",
+        "away": "Quincy (IL)",
+        "home": "Dobyns-Bennett",
+        "as": 59,
+        "hs": 80,
+        "id": "b-12122026-6"
+      },
+      {
+        "date": "12-12-2026",
+        "status": "Final",
+        "away": "Hampton",
+        "home": "Happy Valley",
+        "as": 78,
+        "hs": 33,
+        "id": "b-12122026-7"
+      },
+      {
+        "date": "12-12-2026",
+        "status": "Final",
+        "away": "Rockwood",
+        "home": "Cosby",
+        "as": 45,
+        "hs": 56,
+        "id": "b-12122026-8"
+      },
+      {
+        "date": "12-12-2026",
+        "status": "Final",
+        "away": "Sullivan East",
+        "home": "Hancock County",
+        "as": 53,
+        "hs": 45,
+        "id": "b-12122026-9"
+      },
+      {
+        "date": "12-12-2026",
+        "status": "5:30 PM",
+        "away": "Red Bank",
+        "home": "Maryville",
+        "as": null,
+        "hs": null,
+        "id": "b-12122026-10"
+      },
+      {
+        "date": "12-12-2026",
+        "status": "7:00 PM",
+        "away": "Alcoa",
+        "home": "Hardin Valley",
+        "as": null,
+        "hs": null,
+        "id": "b-12122026-11"
+      },
+      {
+        "date": "12-12-2026",
+        "status": "Final",
+        "away": "Eagleville",
+        "home": "Pickett County",
+        "as": 42,
+        "hs": 70,
+        "id": "b-12122026-12"
+      },
+      {
+        "date": "12-12-2026",
+        "status": "Final",
+        "away": "Lawson",
+        "home": "Upperman",
+        "as": 63,
+        "hs": 69,
+        "id": "b-12122026-13"
+      },
+      {
+        "date": "12-12-2026",
+        "status": "Final",
+        "away": "Huntingdon",
+        "home": "Decatur County Riverside",
+        "as": 80,
+        "hs": 65,
+        "id": "b-12122026-14"
+      },
+      {
+        "date": "12-12-2026",
+        "status": "7:30 PM",
+        "away": "Hampshire",
+        "home": "East Hickman",
+        "as": null,
+        "hs": null,
+        "id": "b-12122026-15"
+      },
+      {
+        "date": "12-12-2026",
+        "status": "Final",
+        "away": "Creek Wood",
+        "home": "Wayne County",
+        "as": 46,
+        "hs": 47,
+        "id": "b-12122026-16"
+      },
+      {
+        "date": "12-12-2026",
+        "status": "Final",
+        "away": "Arlington",
+        "home": "Waverly",
+        "as": 75,
+        "hs": 63,
+        "id": "b-12122026-17"
+      },
+      {
+        "date": "12-12-2026",
+        "status": "Final",
+        "away": "Middleton",
+        "home": "Adamsville",
+        "as": 67,
+        "hs": 55,
+        "id": "b-12122026-18"
+      },
+      {
+        "date": "12-12-2026",
+        "status": "Final",
+        "away": "Trinity Christian",
+        "home": "Haywood",
+        "as": 57,
+        "hs": 69,
+        "id": "b-12122026-19"
+      },
+      {
+        "date": "12-12-2026",
+        "status": "Final",
+        "away": "Good Better Best Academy,NC",
+        "home": "Kirkwood",
+        "as": 60,
+        "hs": 58,
+        "id": "b-12122026-20"
+      },
+      {
+        "date": "12-12-2026",
+        "status": "Final",
+        "away": "USJ",
+        "home": "Liberty",
+        "as": 61,
+        "hs": 54,
+        "id": "b-12122026-21"
+      },
+      {
+        "date": "12-12-2026",
+        "status": "Final",
+        "away": "Milan",
+        "home": "Gibson County",
+        "as": 33,
+        "hs": 47,
+        "id": "b-12122026-22"
+      },
+      {
+        "date": "12-12-2026",
+        "status": "Final",
+        "away": "Jackson Christian",
+        "home": "McNairy Central",
+        "as": 50,
+        "hs": 52,
+        "id": "b-12122026-23"
+      },
+      {
+        "date": "12-12-2026",
+        "status": "Final",
+        "away": "Briarcrest Christian",
+        "home": "Fayette Ware",
+        "as": 54,
+        "hs": 20,
+        "id": "b-12122026-24"
+      },
+      {
+        "date": "12-12-2026",
+        "status": "Final",
+        "away": "BGA",
+        "home": "Middle Tennessee Christian",
+        "as": 68,
+        "hs": 61,
+        "id": "b-12122026-25"
+      },
+      {
+        "date": "12-12-2026",
+        "status": "Final",
+        "away": "Winston-Salem Prep (NC)",
+        "home": "Providence Christian",
+        "as": 47,
+        "hs": 50,
+        "id": "b-12122026-26"
+      },
+      {
+        "date": "12-12-2026",
+        "status": "1:30 PM",
+        "away": "Franklin Road Academy",
+        "home": "Webb School",
+        "as": null,
+        "hs": null,
+        "id": "b-12122026-27"
+      },
+      {
+        "date": "12-12-2026",
+        "status": "Final",
+        "away": "Columbia Academy",
+        "home": "Zion Christian",
+        "as": 73,
+        "hs": 54,
+        "id": "b-12122026-28"
+      },
+      {
+        "date": "12-12-2026",
+        "status": "Final",
+        "away": "Tyner Academy",
+        "home": "Tri-Cities Christian",
+        "as": 56,
+        "hs": 62,
+        "id": "b-12122026-29"
+      }
+    ]
+  }
+}
