@@ -1,1 +1,1749 @@
-PLACEHOLDER
+{
+  "asOf": "2026-12-15T19:30:00-06:00",
+  "sport": "basketball",
+  "girls": {
+    "games": [
+      {
+        "date": "12-15-2026",
+        "status": "6:00 PM",
+        "away": "Rossville Christian",
+        "home": "Marshall Academy (MS)",
+        "as": null,
+        "hs": null,
+        "id": "g-12152026-1"
+      },
+      {
+        "date": "12-15-2026",
+        "status": "7:30 PM",
+        "away": "Scott",
+        "home": "McCreary Central (KY)",
+        "as": null,
+        "hs": null,
+        "id": "g-12152026-2"
+      },
+      {
+        "date": "12-15-2026",
+        "status": "6:00 PM",
+        "away": "CSTHEA Patriots",
+        "home": "Oakwood Christian (GA)",
+        "as": null,
+        "hs": null,
+        "id": "g-12152026-3"
+      },
+      {
+        "date": "12-15-2026",
+        "status": "6:00 PM",
+        "away": "Collierville",
+        "home": "Olive Branch (MS)",
+        "as": null,
+        "hs": null,
+        "id": "g-12152026-4"
+      },
+      {
+        "date": "12-15-2026",
+        "status": "Final",
+        "away": "Cloudland",
+        "home": "Happy Valley",
+        "as": 48,
+        "hs": 26,
+        "id": "g-12152026-5"
+      },
+      {
+        "date": "12-15-2026",
+        "status": "Final",
+        "away": "Cosby",
+        "home": "North Greene",
+        "as": 54,
+        "hs": 53,
+        "id": "g-12152026-6"
+      },
+      {
+        "date": "12-15-2026",
+        "status": "5:00 PM",
+        "away": "David Crockett",
+        "home": "South Greene",
+        "as": null,
+        "hs": null,
+        "id": "g-12152026-7"
+      },
+      {
+        "date": "12-15-2026",
+        "status": "6:30 PM",
+        "away": "Sullivan East",
+        "home": "Unaka",
+        "as": null,
+        "hs": null,
+        "id": "g-12152026-8"
+      },
+      {
+        "date": "12-15-2026",
+        "status": "6:30 PM",
+        "away": "Daniel Boone",
+        "home": "West Ridge",
+        "as": null,
+        "hs": null,
+        "id": "g-12152026-9"
+      },
+      {
+        "date": "12-15-2026",
+        "status": "Final",
+        "away": "Dobyns-Bennett",
+        "home": "Cherokee",
+        "as": 73,
+        "hs": 48,
+        "id": "g-12152026-10"
+      },
+      {
+        "date": "12-15-2026",
+        "status": "Final",
+        "away": "Eagleton Academy",
+        "home": "Gatlinburg-Pittman",
+        "as": 28,
+        "hs": 53,
+        "id": "g-12152026-11"
+      },
+      {
+        "date": "12-15-2026",
+        "status": "Final",
+        "away": "Knox Central",
+        "home": "Jefferson County",
+        "as": 47,
+        "hs": 60,
+        "id": "g-12152026-12"
+      },
+      {
+        "date": "12-15-2026",
+        "status": "Final",
+        "away": "Alcoa",
+        "home": "Maryville",
+        "as": 65,
+        "hs": 38,
+        "id": "g-12152026-13"
+      },
+      {
+        "date": "12-15-2026",
+        "status": "Final",
+        "away": "Morristown East",
+        "home": "Sevier County",
+        "as": 37,
+        "hs": 64,
+        "id": "g-12152026-14"
+      },
+      {
+        "date": "12-15-2026",
+        "status": "Final",
+        "away": "Hampton",
+        "home": "Volunteer",
+        "as": 43,
+        "hs": 51,
+        "id": "g-12152026-15"
+      },
+      {
+        "date": "12-15-2026",
+        "status": "Final",
+        "away": "Northview Academy",
+        "home": "Austin-East",
+        "as": 40,
+        "hs": 53,
+        "id": "g-12152026-16"
+      },
+      {
+        "date": "12-15-2026",
+        "status": "Final",
+        "away": "Oliver Springs",
+        "home": "Campbell County",
+        "as": 42,
+        "hs": 59,
+        "id": "g-12152026-17"
+      },
+      {
+        "date": "12-15-2026",
+        "status": "Final",
+        "away": "Carter",
+        "home": "Fulton",
+        "as": 30,
+        "hs": 77,
+        "id": "g-12152026-18"
+      },
+      {
+        "date": "12-15-2026",
+        "status": "Final",
+        "away": "Hardin Valley",
+        "home": "Karns",
+        "as": 60,
+        "hs": 55,
+        "id": "g-12152026-19"
+      },
+      {
+        "date": "12-15-2026",
+        "status": "Final",
+        "away": "Heritage",
+        "home": "Kingston",
+        "as": 54,
+        "hs": 31,
+        "id": "g-12152026-20"
+      },
+      {
+        "date": "12-15-2026",
+        "status": "Final",
+        "away": "Science Hill",
+        "home": "Knoxville Halls",
+        "as": 62,
+        "hs": 33,
+        "id": "g-12152026-21"
+      },
+      {
+        "date": "12-15-2026",
+        "status": "Final",
+        "away": "Van Buren County",
+        "home": "Meigs County",
+        "as": 69,
+        "hs": 61,
+        "id": "g-12152026-22"
+      },
+      {
+        "date": "12-15-2026",
+        "status": "Final",
+        "away": "Oakdale",
+        "home": "Oneida",
+        "as": 70,
+        "hs": 46,
+        "id": "g-12152026-23"
+      },
+      {
+        "date": "12-15-2026",
+        "status": "6:00 PM",
+        "away": "Cocke County",
+        "home": "Seymour",
+        "as": null,
+        "hs": null,
+        "id": "g-12152026-24"
+      },
+      {
+        "date": "12-15-2026",
+        "status": "Final",
+        "away": "Sequoyah",
+        "home": "Sweetwater",
+        "as": 55,
+        "hs": 37,
+        "id": "g-12152026-25"
+      },
+      {
+        "date": "12-15-2026",
+        "status": "6:00 PM",
+        "away": "William Blount",
+        "home": "West",
+        "as": null,
+        "hs": null,
+        "id": "g-12152026-26"
+      },
+      {
+        "date": "12-15-2026",
+        "status": "Final",
+        "away": "South Doyle",
+        "home": "Anderson County",
+        "as": 39,
+        "hs": 50,
+        "id": "g-12152026-27"
+      },
+      {
+        "date": "12-15-2026",
+        "status": "Final",
+        "away": "Greeneville",
+        "home": "Bearden",
+        "as": 43,
+        "hs": 74,
+        "id": "g-12152026-28"
+      },
+      {
+        "date": "12-15-2026",
+        "status": "Final",
+        "away": "Bledsoe County",
+        "home": "CSAS",
+        "as": 61,
+        "hs": 35,
+        "id": "g-12152026-29"
+      },
+      {
+        "date": "12-15-2026",
+        "status": "Final",
+        "away": "Ooltewah",
+        "home": "Polk County",
+        "as": 42,
+        "hs": 47,
+        "id": "g-12152026-30"
+      },
+      {
+        "date": "12-15-2026",
+        "status": "Final",
+        "away": "Wartburg",
+        "home": "Rockwood",
+        "as": 52,
+        "hs": 57,
+        "id": "g-12152026-31"
+      },
+      {
+        "date": "12-15-2026",
+        "status": "6:00 PM",
+        "away": "Knoxville Grace",
+        "home": "Union County",
+        "as": null,
+        "hs": null,
+        "id": "g-12152026-32"
+      },
+      {
+        "date": "12-15-2026",
+        "status": "Final",
+        "away": "Oak Ridge",
+        "home": "Cleveland",
+        "as": 42,
+        "hs": 59,
+        "id": "g-12152026-33"
+      },
+      {
+        "date": "12-15-2026",
+        "status": "6:00 PM",
+        "away": "Tellico Plains",
+        "home": "Copper Basin",
+        "as": null,
+        "hs": null,
+        "id": "g-12152026-34"
+      },
+      {
+        "date": "12-15-2026",
+        "status": "6:00 PM",
+        "away": "Rhea County",
+        "home": "East Hamilton",
+        "as": null,
+        "hs": null,
+        "id": "g-12152026-35"
+      },
+      {
+        "date": "12-15-2026",
+        "status": "6:00 PM",
+        "away": "Franklin County",
+        "home": "Grundy County",
+        "as": null,
+        "hs": null,
+        "id": "g-12152026-36"
+      },
+      {
+        "date": "12-15-2026",
+        "status": "Final",
+        "away": "Lenoir City",
+        "home": "Loudon",
+        "as": 47,
+        "hs": 23,
+        "id": "g-12152026-37"
+      },
+      {
+        "date": "12-15-2026",
+        "status": "6:30 PM",
+        "away": "Knoxville Catholic",
+        "home": "Walker Valley",
+        "as": null,
+        "hs": null,
+        "id": "g-12152026-38"
+      },
+      {
+        "date": "12-15-2026",
+        "status": "6:00 PM",
+        "away": "Coffee County",
+        "home": "Cannon County",
+        "as": null,
+        "hs": null,
+        "id": "g-12152026-39"
+      },
+      {
+        "date": "12-15-2026",
+        "status": "6:00 PM",
+        "away": "Tyner Academy",
+        "home": "Chattanooga Central",
+        "as": null,
+        "hs": null,
+        "id": "g-12152026-40"
+      },
+      {
+        "date": "12-15-2026",
+        "status": "Final",
+        "away": "Cumberland County",
+        "home": "Cookeville",
+        "as": 46,
+        "hs": 76,
+        "id": "g-12152026-41"
+      },
+      {
+        "date": "12-15-2026",
+        "status": "Final",
+        "away": "Richland",
+        "home": "Lincoln County",
+        "as": 52,
+        "hs": 32,
+        "id": "g-12152026-42"
+      },
+      {
+        "date": "12-15-2026",
+        "status": "Final",
+        "away": "Sequatchie County",
+        "home": "Sale Creek",
+        "as": 61,
+        "hs": 38,
+        "id": "g-12152026-43"
+      },
+      {
+        "date": "12-15-2026",
+        "status": "6:00 PM",
+        "away": "Tullahoma",
+        "home": "Shelbyville",
+        "as": null,
+        "hs": null,
+        "id": "g-12152026-44"
+      },
+      {
+        "date": "12-15-2026",
+        "status": "Final",
+        "away": "Red Bank",
+        "home": "Signal Mountain",
+        "as": 25,
+        "hs": 44,
+        "id": "g-12152026-45"
+      },
+      {
+        "date": "12-15-2026",
+        "status": "Final",
+        "away": "Hixson",
+        "home": "Soddy Daisy",
+        "as": 29,
+        "hs": 55,
+        "id": "g-12152026-46"
+      },
+      {
+        "date": "12-15-2026",
+        "status": "Final",
+        "away": "Macon County",
+        "home": "Clay County",
+        "as": 30,
+        "hs": 47,
+        "id": "g-12152026-47"
+      },
+      {
+        "date": "12-15-2026",
+        "status": "Final",
+        "away": "Station Camp",
+        "home": "Gallatin",
+        "as": 57,
+        "hs": 35,
+        "id": "g-12152026-48"
+      },
+      {
+        "date": "12-15-2026",
+        "status": "Final",
+        "away": "Springfield",
+        "home": "Green Hill",
+        "as": 51,
+        "hs": 67,
+        "id": "g-12152026-49"
+      },
+      {
+        "date": "12-15-2026",
+        "status": "6:00 PM",
+        "away": "Liberty Creek",
+        "home": "Hendersonville",
+        "as": null,
+        "hs": null,
+        "id": "g-12152026-50"
+      },
+      {
+        "date": "12-15-2026",
+        "status": "6:00 PM",
+        "away": "Stewarts Creek",
+        "home": "Lebanon",
+        "as": null,
+        "hs": null,
+        "id": "g-12152026-51"
+      },
+      {
+        "date": "12-15-2026",
+        "status": "Final",
+        "away": "Smith County",
+        "home": "Mt. Juliet",
+        "as": 52,
+        "hs": 53,
+        "id": "g-12152026-52"
+      },
+      {
+        "date": "12-15-2026",
+        "status": "Final",
+        "away": "Portland",
+        "home": "Westmoreland",
+        "as": 34,
+        "hs": 50,
+        "id": "g-12152026-53"
+      },
+      {
+        "date": "12-15-2026",
+        "status": "Final",
+        "away": "York Institute",
+        "home": "White County",
+        "as": 49,
+        "hs": 76,
+        "id": "g-12152026-54"
+      },
+      {
+        "date": "12-15-2026",
+        "status": "6:00 PM",
+        "away": "White House",
+        "home": "White House Heritage",
+        "as": null,
+        "hs": null,
+        "id": "g-12152026-55"
+      },
+      {
+        "date": "12-15-2026",
+        "status": "Final",
+        "away": "Livingston Academy",
+        "home": "DeKalb County",
+        "as": 69,
+        "hs": 42,
+        "id": "g-12152026-56"
+      },
+      {
+        "date": "12-15-2026",
+        "status": "6:00 PM",
+        "away": "Red Boiling Springs",
+        "home": "Gordonsville",
+        "as": null,
+        "hs": null,
+        "id": "g-12152026-57"
+      },
+      {
+        "date": "12-15-2026",
+        "status": "6:00 PM",
+        "away": "East Robertson",
+        "home": "Jo Byrns",
+        "as": null,
+        "hs": null,
+        "id": "g-12152026-58"
+      },
+      {
+        "date": "12-15-2026",
+        "status": "6:00 AM",
+        "away": "Greenbrier",
+        "home": "KIPP Antioch Global",
+        "as": null,
+        "hs": null,
+        "id": "g-12152026-59"
+      },
+      {
+        "date": "12-15-2026",
+        "status": "6:00 PM",
+        "away": "RePublic",
+        "home": "McGavock",
+        "as": null,
+        "hs": null,
+        "id": "g-12152026-60"
+      },
+      {
+        "date": "12-15-2026",
+        "status": "Final",
+        "away": "Battle Creek",
+        "home": "Murfreesboro Central Magnet",
+        "as": 28,
+        "hs": 43,
+        "id": "g-12152026-61"
+      },
+      {
+        "date": "12-15-2026",
+        "status": "6:00 PM",
+        "away": "Jackson County",
+        "home": "Trousdale County",
+        "as": null,
+        "hs": null,
+        "id": "g-12152026-62"
+      },
+      {
+        "date": "12-15-2026",
+        "status": "6:00 PM",
+        "away": "Giles County",
+        "home": "Fayetteville",
+        "as": null,
+        "hs": null,
+        "id": "g-12152026-63"
+      },
+      {
+        "date": "12-15-2026",
+        "status": "6:00 PM",
+        "away": "Harpeth",
+        "home": "Forrest",
+        "as": null,
+        "hs": null,
+        "id": "g-12152026-64"
+      },
+      {
+        "date": "12-15-2026",
+        "status": "Final",
+        "away": "Culleoka",
+        "home": "Moore County",
+        "as": 12,
+        "hs": 64,
+        "id": "g-12152026-65"
+      },
+      {
+        "date": "12-15-2026",
+        "status": "Final",
+        "away": "Community",
+        "home": "Eagleville",
+        "as": 57,
+        "hs": 41,
+        "id": "g-12152026-66"
+      },
+      {
+        "date": "12-15-2026",
+        "status": "Final",
+        "away": "Spring Hill",
+        "home": "East Hickman",
+        "as": 28,
+        "hs": 70,
+        "id": "g-12152026-67"
+      },
+      {
+        "date": "12-15-2026",
+        "status": "6:00 PM",
+        "away": "Perry County",
+        "home": "Hickman County",
+        "as": null,
+        "hs": null,
+        "id": "g-12152026-68"
+      },
+      {
+        "date": "12-15-2026",
+        "status": "6:00 PM",
+        "away": "Wilson Central",
+        "home": "Oakland",
+        "as": null,
+        "hs": null,
+        "id": "g-12152026-69"
+      },
+      {
+        "date": "12-15-2026",
+        "status": "Final",
+        "away": "Smyrna",
+        "home": "Riverdale",
+        "as": 36,
+        "hs": 45,
+        "id": "g-12152026-70"
+      },
+      {
+        "date": "12-15-2026",
+        "status": "6:00 PM",
+        "away": "Marshall County",
+        "home": "Siegel",
+        "as": null,
+        "hs": null,
+        "id": "g-12152026-71"
+      },
+      {
+        "date": "12-15-2026",
+        "status": "6:00 PM",
+        "away": "KIPP - Nashville",
+        "home": "Valor Collegiate",
+        "as": null,
+        "hs": null,
+        "id": "g-12152026-72"
+      },
+      {
+        "date": "12-15-2026",
+        "status": "6:00 PM",
+        "away": "Adamsville",
+        "home": "Collinwood",
+        "as": null,
+        "hs": null,
+        "id": "g-12152026-73"
+      },
+      {
+        "date": "12-15-2026",
+        "status": "Final",
+        "away": "Mt. Pleasant",
+        "home": "Frank Hughes",
+        "as": 42,
+        "hs": 47,
+        "id": "g-12152026-74"
+      },
+      {
+        "date": "12-15-2026",
+        "status": "Final",
+        "away": "Hardin County",
+        "home": "Wayne County",
+        "as": 31,
+        "hs": 47,
+        "id": "g-12152026-75"
+      },
+      {
+        "date": "12-15-2026",
+        "status": "6:00 PM",
+        "away": "Camden Central",
+        "home": "Hollow Rock-Bruceton",
+        "as": null,
+        "hs": null,
+        "id": "g-12152026-76"
+      },
+      {
+        "date": "12-15-2026",
+        "status": "Final",
+        "away": "Columbia",
+        "home": "Lawrence County",
+        "as": 37,
+        "hs": 58,
+        "id": "g-12152026-77"
+      },
+      {
+        "date": "12-15-2026",
+        "status": "6:00 PM",
+        "away": "Stewart County",
+        "home": "McEwen",
+        "as": null,
+        "hs": null,
+        "id": "g-12152026-78"
+      },
+      {
+        "date": "12-15-2026",
+        "status": "6:00 PM",
+        "away": "Fulton County (KY)",
+        "home": "Halls (West TN)",
+        "as": null,
+        "hs": null,
+        "id": "g-12152026-79"
+      },
+      {
+        "date": "12-15-2026",
+        "status": "Final",
+        "away": "Bolivar Central",
+        "home": "Humboldt",
+        "as": 39,
+        "hs": 58,
+        "id": "g-12152026-80"
+      },
+      {
+        "date": "12-15-2026",
+        "status": "6:00 PM",
+        "away": "Covington",
+        "home": "Middleton",
+        "as": null,
+        "hs": null,
+        "id": "g-12152026-81"
+      },
+      {
+        "date": "12-15-2026",
+        "status": "6:00 PM",
+        "away": "South Fulton",
+        "home": "Obion County",
+        "as": null,
+        "hs": null,
+        "id": "g-12152026-82"
+      },
+      {
+        "date": "12-15-2026",
+        "status": "6:00 PM",
+        "away": "Liberty",
+        "home": "Chester County",
+        "as": null,
+        "hs": null,
+        "id": "g-12152026-83"
+      },
+      {
+        "date": "12-15-2026",
+        "status": "6:00 PM",
+        "away": "Dresden",
+        "home": "Gibson County",
+        "as": null,
+        "hs": null,
+        "id": "g-12152026-84"
+      },
+      {
+        "date": "12-15-2026",
+        "status": "6:00 PM",
+        "away": "Bradford",
+        "home": "Gleason",
+        "as": null,
+        "hs": null,
+        "id": "g-12152026-85"
+      },
+      {
+        "date": "12-15-2026",
+        "status": "6:00 PM",
+        "away": "West Carroll",
+        "home": "Greenfield",
+        "as": null,
+        "hs": null,
+        "id": "g-12152026-86"
+      },
+      {
+        "date": "12-15-2026",
+        "status": "Final",
+        "away": "Union City",
+        "home": "Henry County",
+        "as": 46,
+        "hs": 60,
+        "id": "g-12152026-87"
+      },
+      {
+        "date": "12-15-2026",
+        "status": "Final",
+        "away": "Jackson Central-Merry",
+        "home": "Jackson South Side",
+        "as": 18,
+        "hs": 59,
+        "id": "g-12152026-88"
+      },
+      {
+        "date": "12-15-2026",
+        "status": "6:00 PM",
+        "away": "Dyer County",
+        "home": "Lake County",
+        "as": null,
+        "hs": null,
+        "id": "g-12152026-89"
+      },
+      {
+        "date": "12-15-2026",
+        "status": "Final",
+        "away": "Decatur County Riverside",
+        "home": "Lexington",
+        "as": 55,
+        "hs": 28,
+        "id": "g-12152026-90"
+      },
+      {
+        "date": "12-15-2026",
+        "status": "6:00 PM",
+        "away": "Tishomingo County (MS)",
+        "home": "McNairy Central",
+        "as": null,
+        "hs": null,
+        "id": "g-12152026-91"
+      },
+      {
+        "date": "12-15-2026",
+        "status": "6:00 PM",
+        "away": "Jackson North Side",
+        "home": "Westview",
+        "as": null,
+        "hs": null,
+        "id": "g-12152026-92"
+      },
+      {
+        "date": "12-15-2026",
+        "status": "6:00 PM",
+        "away": "Kirby",
+        "home": "Arlington",
+        "as": null,
+        "hs": null,
+        "id": "g-12152026-93"
+      },
+      {
+        "date": "12-15-2026",
+        "status": "6:00 PM",
+        "away": "Middle College",
+        "home": "B.T. Washington",
+        "as": null,
+        "hs": null,
+        "id": "g-12152026-94"
+      },
+      {
+        "date": "12-15-2026",
+        "status": "6:00 PM",
+        "away": "Milan",
+        "home": "Brighton",
+        "as": null,
+        "hs": null,
+        "id": "g-12152026-95"
+      },
+      {
+        "date": "12-15-2026",
+        "status": "6:00 PM",
+        "away": "Douglass",
+        "home": "Memphis East",
+        "as": null,
+        "hs": null,
+        "id": "g-12152026-96"
+      },
+      {
+        "date": "12-15-2026",
+        "status": "6:00 PM",
+        "away": "Ripley",
+        "home": "Millington",
+        "as": null,
+        "hs": null,
+        "id": "g-12152026-97"
+      },
+      {
+        "date": "12-15-2026",
+        "status": "6:00 PM",
+        "away": "Dyersburg",
+        "home": "Munford",
+        "as": null,
+        "hs": null,
+        "id": "g-12152026-98"
+      },
+      {
+        "date": "12-15-2026",
+        "status": "6:00 PM",
+        "away": "Soulsville",
+        "home": "University High- Memphis",
+        "as": null,
+        "hs": null,
+        "id": "g-12152026-99"
+      },
+      {
+        "date": "12-15-2026",
+        "status": "6:00 PM",
+        "away": "Hamilton",
+        "home": "Fairley",
+        "as": null,
+        "hs": null,
+        "id": "g-12152026-100"
+      },
+      {
+        "date": "12-15-2026",
+        "status": "6:00 PM",
+        "away": "Westwood",
+        "home": "Lakeland Prep",
+        "as": null,
+        "hs": null,
+        "id": "g-12152026-101"
+      },
+      {
+        "date": "12-15-2026",
+        "status": "6:00 PM",
+        "away": "Craigmont",
+        "home": "Memphis School of Excellence",
+        "as": null,
+        "hs": null,
+        "id": "g-12152026-102"
+      },
+      {
+        "date": "12-15-2026",
+        "status": "6:00 PM",
+        "away": "Raleigh Egypt",
+        "home": "Memphis School of Excellence- Cordova",
+        "as": null,
+        "hs": null,
+        "id": "g-12152026-103"
+      },
+      {
+        "date": "12-15-2026",
+        "status": "6:00 PM",
+        "away": "Melrose",
+        "home": "Sheffield",
+        "as": null,
+        "hs": null,
+        "id": "g-12152026-104"
+      },
+      {
+        "date": "12-15-2026",
+        "status": "6:00 PM",
+        "away": "Germantown",
+        "home": "Southwind",
+        "as": null,
+        "hs": null,
+        "id": "g-12152026-105"
+      },
+      {
+        "date": "12-15-2026",
+        "status": "6:00 PM",
+        "away": "Freedom Prep",
+        "home": "Wooddale",
+        "as": null,
+        "hs": null,
+        "id": "g-12152026-106"
+      },
+      {
+        "date": "12-15-2026",
+        "status": "6:30 PM",
+        "away": "Concord Christian",
+        "home": "Annoor Academy",
+        "as": null,
+        "hs": null,
+        "id": "g-12152026-107"
+      },
+      {
+        "date": "12-15-2026",
+        "status": "5:30 PM",
+        "away": "Mount Pisgah Christian",
+        "home": "First Baptist Academy",
+        "as": null,
+        "hs": null,
+        "id": "g-12152026-108"
+      },
+      {
+        "date": "12-15-2026",
+        "status": "Final",
+        "away": "Lakeway Christian",
+        "home": "The King's Academy",
+        "as": 31,
+        "hs": 88,
+        "id": "g-12152026-109"
+      },
+      {
+        "date": "12-15-2026",
+        "status": "6:00 PM",
+        "away": "Notre Dame",
+        "home": "Chattanooga Grace",
+        "as": null,
+        "hs": null,
+        "id": "g-12152026-110"
+      },
+      {
+        "date": "12-15-2026",
+        "status": "6:00 PM",
+        "away": "Memphis Central",
+        "home": "Harding Academy",
+        "as": null,
+        "hs": null,
+        "id": "g-12152026-111"
+      },
+      {
+        "date": "12-15-2026",
+        "status": "2:00 PM",
+        "away": "Jackson Christian",
+        "home": "St. Benedict",
+        "as": null,
+        "hs": null,
+        "id": "g-12152026-112"
+      },
+      {
+        "date": "12-15-2026",
+        "status": "6:00 PM",
+        "away": "Merrol Hyde",
+        "home": "Pleasant View Christian",
+        "as": null,
+        "hs": null,
+        "id": "g-12152026-113"
+      },
+      {
+        "date": "12-15-2026",
+        "status": "6:00 PM",
+        "away": "Hampshire",
+        "home": "Riverside Christian",
+        "as": null,
+        "hs": null,
+        "id": "g-12152026-114"
+      },
+      {
+        "date": "12-15-2026",
+        "status": "Final",
+        "away": "Providence Academy",
+        "home": "Tri-Cities Christian",
+        "as": 40,
+        "hs": 55,
+        "id": "g-12152026-115"
+      }
+    ]
+  },
+  "boys": {
+    "games": [
+      {
+        "date": "12-15-2026",
+        "status": "7:15 PM",
+        "away": "Rossville Christian",
+        "home": "Marshall Academy (MS)",
+        "as": null,
+        "hs": null,
+        "id": "b-12152026-1"
+      },
+      {
+        "date": "12-15-2026",
+        "status": "6:00 PM",
+        "away": "Scott",
+        "home": "McCreary Central (KY)",
+        "as": null,
+        "hs": null,
+        "id": "b-12152026-2"
+      },
+      {
+        "date": "12-15-2026",
+        "status": "2nd Qt. 8:00",
+        "away": "Cosby",
+        "home": "North Greene",
+        "as": 28,
+        "hs": 9,
+        "id": "b-12152026-3"
+      },
+      {
+        "date": "12-15-2026",
+        "status": "7:30 PM",
+        "away": "David Crockett",
+        "home": "South Greene",
+        "as": null,
+        "hs": null,
+        "id": "b-12152026-4"
+      },
+      {
+        "date": "12-15-2026",
+        "status": "3rd Qt. 8:00",
+        "away": "Dobyns-Bennett",
+        "home": "Cherokee",
+        "as": 54,
+        "hs": 36,
+        "id": "b-12152026-5"
+      },
+      {
+        "date": "12-15-2026",
+        "status": "7:30 PM",
+        "away": "Knox Central",
+        "home": "Jefferson County",
+        "as": null,
+        "hs": null,
+        "id": "b-12152026-6"
+      },
+      {
+        "date": "12-15-2026",
+        "status": "7:30 PM",
+        "away": "Morristown East",
+        "home": "Sevier County",
+        "as": null,
+        "hs": null,
+        "id": "b-12152026-7"
+      },
+      {
+        "date": "12-15-2026",
+        "status": "7:30 PM",
+        "away": "Oliver Springs",
+        "home": "Campbell County",
+        "as": null,
+        "hs": null,
+        "id": "b-12152026-8"
+      },
+      {
+        "date": "12-15-2026",
+        "status": "7:30 PM",
+        "away": "Jellico",
+        "home": "Jellico",
+        "as": null,
+        "hs": null,
+        "id": "b-12152026-9"
+      },
+      {
+        "date": "12-15-2026",
+        "status": "7:30 PM",
+        "away": "Hardin Valley",
+        "home": "Karns",
+        "as": null,
+        "hs": null,
+        "id": "b-12152026-10"
+      },
+      {
+        "date": "12-15-2026",
+        "status": "7:30 PM",
+        "away": "Science Hill",
+        "home": "Knoxville Halls",
+        "as": null,
+        "hs": null,
+        "id": "b-12152026-11"
+      },
+      {
+        "date": "12-15-2026",
+        "status": "6:30 PM",
+        "away": "Van Buren County",
+        "home": "Meigs County",
+        "as": null,
+        "hs": null,
+        "id": "b-12152026-12"
+      },
+      {
+        "date": "12-15-2026",
+        "status": "7:30 PM",
+        "away": "Oakdale",
+        "home": "Oneida",
+        "as": null,
+        "hs": null,
+        "id": "b-12152026-13"
+      },
+      {
+        "date": "12-15-2026",
+        "status": "7:30 PM",
+        "away": "Cocke County",
+        "home": "Seymour",
+        "as": null,
+        "hs": null,
+        "id": "b-12152026-14"
+      },
+      {
+        "date": "12-15-2026",
+        "status": "7:30 PM",
+        "away": "William Blount",
+        "home": "West",
+        "as": null,
+        "hs": null,
+        "id": "b-12152026-15"
+      },
+      {
+        "date": "12-15-2026",
+        "status": "7:30 PM",
+        "away": "South Doyle",
+        "home": "Anderson County",
+        "as": null,
+        "hs": null,
+        "id": "b-12152026-16"
+      },
+      {
+        "date": "12-15-2026",
+        "status": "8:00 PM",
+        "away": "Wartburg",
+        "home": "Rockwood",
+        "as": null,
+        "hs": null,
+        "id": "b-12152026-17"
+      },
+      {
+        "date": "12-15-2026",
+        "status": "7:30 PM",
+        "away": "Oak Ridge",
+        "home": "Cleveland",
+        "as": null,
+        "hs": null,
+        "id": "b-12152026-18"
+      },
+      {
+        "date": "12-15-2026",
+        "status": "7:30 PM",
+        "away": "Tellico Plains",
+        "home": "Copper Basin",
+        "as": null,
+        "hs": null,
+        "id": "b-12152026-19"
+      },
+      {
+        "date": "12-15-2026",
+        "status": "Final",
+        "away": "Rhea County",
+        "home": "East Hamilton",
+        "as": 45,
+        "hs": 76,
+        "id": "b-12152026-20"
+      },
+      {
+        "date": "12-15-2026",
+        "status": "7:30 PM",
+        "away": "Franklin County",
+        "home": "Grundy County",
+        "as": null,
+        "hs": null,
+        "id": "b-12152026-21"
+      },
+      {
+        "date": "12-15-2026",
+        "status": "Halftime",
+        "away": "Lenoir City",
+        "home": "Loudon",
+        "as": 25,
+        "hs": 32,
+        "id": "b-12152026-22"
+      },
+      {
+        "date": "12-15-2026",
+        "status": "7:00 PM",
+        "away": "McMinn County",
+        "home": "Sequoyah",
+        "as": null,
+        "hs": null,
+        "id": "b-12152026-23"
+      },
+      {
+        "date": "12-15-2026",
+        "status": "7:30 PM",
+        "away": "Cumberland County",
+        "home": "Cookeville",
+        "as": null,
+        "hs": null,
+        "id": "b-12152026-24"
+      },
+      {
+        "date": "12-15-2026",
+        "status": "7:30 PM",
+        "away": "Richland",
+        "home": "Lincoln County",
+        "as": null,
+        "hs": null,
+        "id": "b-12152026-25"
+      },
+      {
+        "date": "12-15-2026",
+        "status": "7:00 PM",
+        "away": "Sequatchie County",
+        "home": "Sale Creek",
+        "as": null,
+        "hs": null,
+        "id": "b-12152026-26"
+      },
+      {
+        "date": "12-15-2026",
+        "status": "7:30 PM",
+        "away": "Tullahoma",
+        "home": "Shelbyville",
+        "as": null,
+        "hs": null,
+        "id": "b-12152026-27"
+      },
+      {
+        "date": "12-15-2026",
+        "status": "7:30 PM",
+        "away": "Macon County",
+        "home": "Clay County",
+        "as": null,
+        "hs": null,
+        "id": "b-12152026-28"
+      },
+      {
+        "date": "12-15-2026",
+        "status": "7:30 PM",
+        "away": "Station Camp",
+        "home": "Gallatin",
+        "as": null,
+        "hs": null,
+        "id": "b-12152026-29"
+      },
+      {
+        "date": "12-15-2026",
+        "status": "7:30 PM",
+        "away": "Springfield",
+        "home": "Green Hill",
+        "as": null,
+        "hs": null,
+        "id": "b-12152026-30"
+      },
+      {
+        "date": "12-15-2026",
+        "status": "7:00 PM",
+        "away": "Liberty Creek",
+        "home": "Hendersonville",
+        "as": null,
+        "hs": null,
+        "id": "b-12152026-31"
+      },
+      {
+        "date": "12-15-2026",
+        "status": "7:30 PM",
+        "away": "Stewarts Creek",
+        "home": "Lebanon",
+        "as": null,
+        "hs": null,
+        "id": "b-12152026-32"
+      },
+      {
+        "date": "12-15-2026",
+        "status": "7:30 PM",
+        "away": "Portland",
+        "home": "Westmoreland",
+        "as": null,
+        "hs": null,
+        "id": "b-12152026-33"
+      },
+      {
+        "date": "12-15-2026",
+        "status": "7:30 PM",
+        "away": "White House",
+        "home": "White House Heritage",
+        "as": null,
+        "hs": null,
+        "id": "b-12152026-34"
+      },
+      {
+        "date": "12-15-2026",
+        "status": "7:30 PM",
+        "away": "Livingston Academy",
+        "home": "DeKalb County",
+        "as": null,
+        "hs": null,
+        "id": "b-12152026-35"
+      },
+      {
+        "date": "12-15-2026",
+        "status": "7:30 PM",
+        "away": "Red Boiling Springs",
+        "home": "Gordonsville",
+        "as": null,
+        "hs": null,
+        "id": "b-12152026-36"
+      },
+      {
+        "date": "12-15-2026",
+        "status": "7:30 PM",
+        "away": "East Robertson",
+        "home": "Jo Byrns",
+        "as": null,
+        "hs": null,
+        "id": "b-12152026-37"
+      },
+      {
+        "date": "12-15-2026",
+        "status": "7:30 PM",
+        "away": "Greenbrier",
+        "home": "KIPP Antioch Global",
+        "as": null,
+        "hs": null,
+        "id": "b-12152026-38"
+      },
+      {
+        "date": "12-15-2026",
+        "status": "7:30 PM",
+        "away": "Battle Creek",
+        "home": "Murfreesboro Central Magnet",
+        "as": null,
+        "hs": null,
+        "id": "b-12152026-39"
+      },
+      {
+        "date": "12-15-2026",
+        "status": "7:30 PM",
+        "away": "Jackson County",
+        "home": "Trousdale County",
+        "as": null,
+        "hs": null,
+        "id": "b-12152026-40"
+      },
+      {
+        "date": "12-15-2026",
+        "status": "7:30 PM",
+        "away": "Giles County",
+        "home": "Fayetteville",
+        "as": null,
+        "hs": null,
+        "id": "b-12152026-41"
+      },
+      {
+        "date": "12-15-2026",
+        "status": "7:30 PM",
+        "away": "Harpeth",
+        "home": "Forrest",
+        "as": null,
+        "hs": null,
+        "id": "b-12152026-42"
+      },
+      {
+        "date": "12-15-2026",
+        "status": "7:30 PM",
+        "away": "Community",
+        "home": "Eagleville",
+        "as": null,
+        "hs": null,
+        "id": "b-12152026-43"
+      },
+      {
+        "date": "12-15-2026",
+        "status": "7:30 PM",
+        "away": "Spring Hill",
+        "home": "East Hickman",
+        "as": null,
+        "hs": null,
+        "id": "b-12152026-44"
+      },
+      {
+        "date": "12-15-2026",
+        "status": "7:30 PM",
+        "away": "Perry County",
+        "home": "Hickman County",
+        "as": null,
+        "hs": null,
+        "id": "b-12152026-45"
+      },
+      {
+        "date": "12-15-2026",
+        "status": "7:30 PM",
+        "away": "Wilson Central",
+        "home": "Oakland",
+        "as": null,
+        "hs": null,
+        "id": "b-12152026-46"
+      },
+      {
+        "date": "12-15-2026",
+        "status": "7:30 PM",
+        "away": "Smyrna",
+        "home": "Riverdale",
+        "as": null,
+        "hs": null,
+        "id": "b-12152026-47"
+      },
+      {
+        "date": "12-15-2026",
+        "status": "7:30 PM",
+        "away": "Marshall County",
+        "home": "Siegel",
+        "as": null,
+        "hs": null,
+        "id": "b-12152026-48"
+      },
+      {
+        "date": "12-15-2026",
+        "status": "7:30 PM",
+        "away": "Adamsville",
+        "home": "Collinwood",
+        "as": null,
+        "hs": null,
+        "id": "b-12152026-49"
+      },
+      {
+        "date": "12-15-2026",
+        "status": "7:30 PM",
+        "away": "Mt. Pleasant",
+        "home": "Frank Hughes",
+        "as": null,
+        "hs": null,
+        "id": "b-12152026-50"
+      },
+      {
+        "date": "12-15-2026",
+        "status": "7:30 PM",
+        "away": "Hardin County",
+        "home": "Wayne County",
+        "as": null,
+        "hs": null,
+        "id": "b-12152026-51"
+      },
+      {
+        "date": "12-15-2026",
+        "status": "7:00 PM",
+        "away": "Camden Central",
+        "home": "Hollow Rock-Bruceton",
+        "as": null,
+        "hs": null,
+        "id": "b-12152026-52"
+      },
+      {
+        "date": "12-15-2026",
+        "status": "7:30 PM",
+        "away": "Sycamore",
+        "home": "Houston County",
+        "as": null,
+        "hs": null,
+        "id": "b-12152026-53"
+      },
+      {
+        "date": "12-15-2026",
+        "status": "7:30 PM",
+        "away": "Columbia",
+        "home": "Lawrence County",
+        "as": null,
+        "hs": null,
+        "id": "b-12152026-54"
+      },
+      {
+        "date": "12-15-2026",
+        "status": "7:30 PM",
+        "away": "Stewart County",
+        "home": "McEwen",
+        "as": null,
+        "hs": null,
+        "id": "b-12152026-55"
+      },
+      {
+        "date": "12-15-2026",
+        "status": "7:15 PM",
+        "away": "Fulton County (KY)",
+        "home": "Halls (West TN)",
+        "as": null,
+        "hs": null,
+        "id": "b-12152026-56"
+      },
+      {
+        "date": "12-15-2026",
+        "status": "7:15 PM",
+        "away": "Bolivar Central",
+        "home": "Humboldt",
+        "as": null,
+        "hs": null,
+        "id": "b-12152026-57"
+      },
+      {
+        "date": "12-15-2026",
+        "status": "7:30 PM",
+        "away": "Covington",
+        "home": "Middleton",
+        "as": null,
+        "hs": null,
+        "id": "b-12152026-58"
+      },
+      {
+        "date": "12-15-2026",
+        "status": "7:30 PM",
+        "away": "South Fulton",
+        "home": "Obion County",
+        "as": null,
+        "hs": null,
+        "id": "b-12152026-59"
+      },
+      {
+        "date": "12-15-2026",
+        "status": "7:15 PM",
+        "away": "Liberty",
+        "home": "Chester County",
+        "as": null,
+        "hs": null,
+        "id": "b-12152026-60"
+      },
+      {
+        "date": "12-15-2026",
+        "status": "7:15 PM",
+        "away": "Dresden",
+        "home": "Gibson County",
+        "as": null,
+        "hs": null,
+        "id": "b-12152026-61"
+      },
+      {
+        "date": "12-15-2026",
+        "status": "7:30 PM",
+        "away": "Bradford",
+        "home": "Gleason",
+        "as": null,
+        "hs": null,
+        "id": "b-12152026-62"
+      },
+      {
+        "date": "12-15-2026",
+        "status": "7:15 PM",
+        "away": "West Carroll",
+        "home": "Greenfield",
+        "as": null,
+        "hs": null,
+        "id": "b-12152026-63"
+      },
+      {
+        "date": "12-15-2026",
+        "status": "7:30 PM",
+        "away": "Jackson Central-Merry",
+        "home": "Jackson South Side",
+        "as": null,
+        "hs": null,
+        "id": "b-12152026-64"
+      },
+      {
+        "date": "12-15-2026",
+        "status": "7:15 PM",
+        "away": "Dyer County",
+        "home": "Lake County",
+        "as": null,
+        "hs": null,
+        "id": "b-12152026-65"
+      },
+      {
+        "date": "12-15-2026",
+        "status": "7:15 PM",
+        "away": "Decatur County Riverside",
+        "home": "Lexington",
+        "as": null,
+        "hs": null,
+        "id": "b-12152026-66"
+      },
+      {
+        "date": "12-15-2026",
+        "status": "7:30 PM",
+        "away": "Tishomingo County (MS)",
+        "home": "McNairy Central",
+        "as": null,
+        "hs": null,
+        "id": "b-12152026-67"
+      },
+      {
+        "date": "12-15-2026",
+        "status": "7:15 PM",
+        "away": "Jackson North Side",
+        "home": "Westview",
+        "as": null,
+        "hs": null,
+        "id": "b-12152026-68"
+      },
+      {
+        "date": "12-15-2026",
+        "status": "7:15 PM",
+        "away": "Milan",
+        "home": "Brighton",
+        "as": null,
+        "hs": null,
+        "id": "b-12152026-69"
+      },
+      {
+        "date": "12-15-2026",
+        "status": "7:30 PM",
+        "away": "Ripley",
+        "home": "Millington",
+        "as": null,
+        "hs": null,
+        "id": "b-12152026-70"
+      },
+      {
+        "date": "12-15-2026",
+        "status": "7:15 PM",
+        "away": "Dyersburg",
+        "home": "Munford",
+        "as": null,
+        "hs": null,
+        "id": "b-12152026-71"
+      },
+      {
+        "date": "12-15-2026",
+        "status": "7:30 PM",
+        "away": "Raleigh Egypt",
+        "home": "Memphis School of Excellence- Cordova",
+        "as": null,
+        "hs": null,
+        "id": "b-12152026-72"
+      },
+      {
+        "date": "12-15-2026",
+        "status": "7:30 PM",
+        "away": "Germantown",
+        "home": "Southwind",
+        "as": null,
+        "hs": null,
+        "id": "b-12152026-73"
+      },
+      {
+        "date": "12-15-2026",
+        "status": "7:30 PM",
+        "away": "Freedom Prep",
+        "home": "Wooddale",
+        "as": null,
+        "hs": null,
+        "id": "b-12152026-74"
+      },
+      {
+        "date": "12-15-2026",
+        "status": "7:00 PM",
+        "away": "CAK",
+        "home": "First Baptist Academy",
+        "as": null,
+        "hs": null,
+        "id": "b-12152026-75"
+      },
+      {
+        "date": "12-15-2026",
+        "status": "7:15 PM",
+        "away": "Jackson Christian",
+        "home": "St. Benedict",
+        "as": null,
+        "hs": null,
+        "id": "b-12152026-76"
+      },
+      {
+        "date": "12-15-2026",
+        "status": "6:00 PM",
+        "away": "Merrol Hyde",
+        "home": "Pleasant View Christian",
+        "as": null,
+        "hs": null,
+        "id": "b-12152026-77"
+      },
+      {
+        "date": "12-15-2026",
+        "status": "7:30 PM",
+        "away": "Hampshire",
+        "home": "Riverside Christian",
+        "as": null,
+        "hs": null,
+        "id": "b-12152026-78"
+      }
+    ]
+  }
+}
