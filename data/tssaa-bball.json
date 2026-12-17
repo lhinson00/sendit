@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-16T19:30:00-06:00",
+  "asOf": "2026-12-16T21:40:00-06:00",
   "sport": "basketball",
   "girls": {
     "games": [
@@ -15,11 +15,11 @@
       {
         "id": "g-12162026-2",
         "date": "12-16-2026",
-        "status": "6:00 PM",
+        "status": "Final",
         "away": "Knowledge Academies",
         "home": "Clarkrange",
-        "as": null,
-        "hs": null
+        "as": 46,
+        "hs": 68
       },
       {
         "id": "g-12162026-3",
@@ -33,11 +33,11 @@
       {
         "id": "g-12162026-4",
         "date": "12-16-2026",
-        "status": "6:00 PM",
+        "status": "Final",
         "away": "Wooddale",
         "home": "Fayette Ware",
-        "as": null,
-        "hs": null
+        "as": 31,
+        "hs": 37
       },
       {
         "id": "g-12162026-5",
@@ -64,11 +64,11 @@
       {
         "id": "b-12162026-1",
         "date": "12-16-2026",
-        "status": "6:30 PM",
+        "status": "Final",
         "away": "Hancock County",
         "home": "Rye Cove (VA)",
-        "as": null,
-        "hs": null
+        "as": 72,
+        "hs": 56
       },
       {
         "id": "b-12162026-2",
