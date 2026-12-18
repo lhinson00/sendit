@@ -1,1 +1,29 @@
-PLACEHOLDER
+{
+  "asOf": "2026-12-17T19:30:00-06:00",
+  "sport": "basketball",
+  "girls": {
+    "games": [
+      {
+        "id": "g-12172026-1",
+        "date": "12-17-2026",
+        "status": "6:00 PM",
+        "away": "Independent Athletic Ministries",
+        "home": "Bethel Christian Academy (NC)",
+        "as": null,
+        "hs": null
+      },
+      {
+        "id": "g-12172026-2",
+        "date": "12-17-2026",
+        "status": "6:00 PM",
+        "away": "Red Boiling Springs",
+        "home": "Cumberland County (KY)",
+        "as": null,
+        "hs": null
+      }
+    ]
+  },
+  "boys": {
+    "games": []
+  }
+}
