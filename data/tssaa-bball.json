@@ -1,1 +1,20 @@
-PLACEHOLDER_WILL_REPLACE
+{
+  "asOf": "2026-12-21T19:30:00-06:00",
+  "sport": "basketball",
+  "girls": {
+    "games": [
+      {
+        "id": "g-1",
+        "date": "12-21-2026",
+        "status": "8:00 PM",
+        "away": "Livingston Academy",
+        "home": "Clinton County (KY)",
+        "as": null,
+        "hs": null
+      }
+    ]
+  },
+  "boys": {
+    "games": []
+  }
+}
