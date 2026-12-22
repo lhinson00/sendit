@@ -1,1 +1,29 @@
-PLACEHOLDER_FOR_FULL_JSON
+{
+  "asOf": "2026-12-21T21:39:00-06:00",
+  "sport": "basketball",
+  "girls": {
+    "games": [
+      {
+        "id": "g-1",
+        "date": "12-21-2026",
+        "status": "Final",
+        "away": "Livingston Academy",
+        "home": "Clinton County (KY)",
+        "as": 87,
+        "hs": 45
+      },
+      {
+        "id": "g-2",
+        "date": "12-21-2026",
+        "status": "Final",
+        "away": "Copper Basin",
+        "home": "Fannin County (GA)",
+        "as": 18,
+        "hs": 70
+      }
+    ]
+  },
+  "boys": {
+    "games": []
+  }
+}
