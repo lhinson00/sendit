@@ -1,1 +1,20 @@
-PLACEHOLDER
+{
+  "asOf": "2026-12-22T21:39:00-06:00",
+  "sport": "basketball",
+  "girls": {
+    "games": [
+      {
+        "id": "g-1",
+        "date": "12-22-2026",
+        "status": "4:00 PM",
+        "away": "Copper Basin",
+        "home": "Cass (GA)",
+        "as": null,
+        "hs": null
+      }
+    ]
+  },
+  "boys": {
+    "games": []
+  }
+}
