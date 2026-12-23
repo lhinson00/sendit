@@ -1,1 +1,1209 @@
-PLACEHOLDER
+{
+  "asOf": "2026-12-22T19:30:00-06:00",
+  "sport": "basketball",
+  "girls": {
+    "games": [
+      {
+        "id": "g-1",
+        "date": "12-22-2026",
+        "status": "4:00 PM",
+        "away": "Copper Basin",
+        "home": "Cass (GA)",
+        "as": null,
+        "hs": null
+      },
+      {
+        "id": "g-2",
+        "date": "12-22-2026",
+        "status": "6:00 AM",
+        "away": "Hardin County",
+        "home": "Central (AL)",
+        "as": null,
+        "hs": null
+      },
+      {
+        "id": "g-3",
+        "date": "12-22-2026",
+        "status": "Final",
+        "away": "Clarkrange",
+        "home": "Clinton County (KY)",
+        "as": 35,
+        "hs": 52
+      },
+      {
+        "id": "g-4",
+        "date": "12-22-2026",
+        "status": "Final",
+        "away": "Livingston Academy",
+        "home": "Hopkins County Central (KY)",
+        "as": 51,
+        "hs": 45
+      },
+      {
+        "id": "g-5",
+        "date": "12-22-2026",
+        "status": "6:30 PM",
+        "away": "Tennessee",
+        "home": "Virginia (VA)",
+        "as": null,
+        "hs": null
+      },
+      {
+        "id": "g-6",
+        "date": "12-22-2026",
+        "status": "6:30 PM",
+        "away": "Chuckey-Doak",
+        "home": "Cloudland",
+        "as": null,
+        "hs": null
+      },
+      {
+        "id": "g-7",
+        "date": "12-22-2026",
+        "status": "Final",
+        "away": "F.C. Boyd, Sr. Christian",
+        "home": "Morristown West",
+        "as": 60,
+        "hs": 45
+      },
+      {
+        "id": "g-8",
+        "date": "12-22-2026",
+        "status": "8:30 PM",
+        "away": "Dobyns-Bennett",
+        "home": "Science Hill",
+        "as": null,
+        "hs": null
+      },
+      {
+        "id": "g-9",
+        "date": "12-22-2026",
+        "status": "Final",
+        "away": "Beech",
+        "home": "Gatlinburg-Pittman",
+        "as": 41,
+        "hs": 45
+      },
+      {
+        "id": "g-10",
+        "date": "12-22-2026",
+        "status": "Final",
+        "away": "Morristown East",
+        "home": "Pigeon Forge",
+        "as": 61,
+        "hs": 69
+      },
+      {
+        "id": "g-11",
+        "date": "12-22-2026",
+        "status": "Final",
+        "away": "Muscle Shoals (AL)",
+        "home": "Seymour",
+        "as": 67,
+        "hs": 58
+      },
+      {
+        "id": "g-12",
+        "date": "12-22-2026",
+        "status": "Final",
+        "away": "York Institute",
+        "home": "Tellico Plains",
+        "as": 41,
+        "hs": 49
+      },
+      {
+        "id": "g-13",
+        "date": "12-22-2026",
+        "status": "Final",
+        "away": "Fulton",
+        "home": "Anderson County",
+        "as": 58,
+        "hs": 61
+      },
+      {
+        "id": "g-14",
+        "date": "12-22-2026",
+        "status": "Final",
+        "away": "Powell",
+        "home": "Oak Ridge",
+        "as": 50,
+        "hs": 62
+      },
+      {
+        "id": "g-15",
+        "date": "12-22-2026",
+        "status": "Final",
+        "away": "Kingston",
+        "home": "Scott",
+        "as": 53,
+        "hs": 49
+      },
+      {
+        "id": "g-16",
+        "date": "12-22-2026",
+        "status": "6:00 PM",
+        "away": "Tyner Academy",
+        "home": "East Hamilton",
+        "as": null,
+        "hs": null
+      },
+      {
+        "id": "g-17",
+        "date": "12-22-2026",
+        "status": "Final",
+        "away": "Rhea County",
+        "home": "Sequoyah",
+        "as": 80,
+        "hs": 57
+      },
+      {
+        "id": "g-18",
+        "date": "12-22-2026",
+        "status": "Final",
+        "away": "Notre Dame Academy (KY)",
+        "home": "Coffee County",
+        "as": 54,
+        "hs": 63
+      },
+      {
+        "id": "g-19",
+        "date": "12-22-2026",
+        "status": "Final",
+        "away": "Summit",
+        "home": "Coffee County",
+        "as": 23,
+        "hs": 71
+      },
+      {
+        "id": "g-20",
+        "date": "12-22-2026",
+        "status": "Final",
+        "away": "Independence",
+        "home": "Cookeville",
+        "as": 60,
+        "hs": 50
+      },
+      {
+        "id": "g-21",
+        "date": "12-22-2026",
+        "status": "Final",
+        "away": "Dawson Springs (KY)",
+        "home": "Monterey",
+        "as": 25,
+        "hs": 60
+      },
+      {
+        "id": "g-22",
+        "date": "12-22-2026",
+        "status": "Final",
+        "away": "Russell County (KY)",
+        "home": "Signal Mountain",
+        "as": 53,
+        "hs": 42
+      },
+      {
+        "id": "g-23",
+        "date": "12-22-2026",
+        "status": "Final",
+        "away": "Covington",
+        "home": "Van Buren County",
+        "as": 54,
+        "hs": 60
+      },
+      {
+        "id": "g-24",
+        "date": "12-22-2026",
+        "status": "6:00 PM",
+        "away": "Grundy County",
+        "home": "Whitwell",
+        "as": null,
+        "hs": null
+      },
+      {
+        "id": "g-25",
+        "date": "12-22-2026",
+        "status": "Final",
+        "away": "Livingston Academy",
+        "home": "Clarkrange",
+        "as": 49,
+        "hs": 8
+      },
+      {
+        "id": "g-26",
+        "date": "12-22-2026",
+        "status": "Final",
+        "away": "Luella (GA)",
+        "home": "Green Hill",
+        "as": 40,
+        "hs": 55
+      },
+      {
+        "id": "g-27",
+        "date": "12-22-2026",
+        "status": "Final",
+        "away": "Collierville",
+        "home": "Lebanon",
+        "as": 40,
+        "hs": 58
+      },
+      {
+        "id": "g-28",
+        "date": "12-22-2026",
+        "status": "Final",
+        "away": "Notre Dame Academy (KY)",
+        "home": "Mt. Juliet",
+        "as": 35,
+        "hs": 43
+      },
+      {
+        "id": "g-29",
+        "date": "12-22-2026",
+        "status": "Scheduled",
+        "away": "Antioch",
+        "home": "Pickett County",
+        "as": null,
+        "hs": null
+      },
+      {
+        "id": "g-30",
+        "date": "12-22-2026",
+        "status": "Final",
+        "away": "Wenonah (AL)",
+        "home": "Westmoreland",
+        "as": 56,
+        "hs": 64
+      },
+      {
+        "id": "g-31",
+        "date": "12-22-2026",
+        "status": "Final",
+        "away": "Dyersburg",
+        "home": "White County",
+        "as": 55,
+        "hs": 98
+      },
+      {
+        "id": "g-32",
+        "date": "12-22-2026",
+        "status": "Final",
+        "away": "Providence Academy",
+        "home": "White County",
+        "as": 36,
+        "hs": 78
+      },
+      {
+        "id": "g-33",
+        "date": "12-22-2026",
+        "status": "2:00 PM",
+        "away": "St. George's",
+        "home": "White House Heritage",
+        "as": null,
+        "hs": null
+      },
+      {
+        "id": "g-34",
+        "date": "12-22-2026",
+        "status": "Final",
+        "away": "Blackman",
+        "home": "Wilson Central",
+        "as": 52,
+        "hs": 39
+      },
+      {
+        "id": "g-35",
+        "date": "12-22-2026",
+        "status": "Final",
+        "away": "Wooddale",
+        "home": "DeKalb County",
+        "as": 40,
+        "hs": 61
+      },
+      {
+        "id": "g-36",
+        "date": "12-22-2026",
+        "status": "Final",
+        "away": "Bell County (KY)",
+        "home": "Watertown",
+        "as": 35,
+        "hs": 61
+      },
+      {
+        "id": "g-37",
+        "date": "12-22-2026",
+        "status": "Final",
+        "away": "Letcher County Central (KY)",
+        "home": "Cascade",
+        "as": 72,
+        "hs": 53
+      },
+      {
+        "id": "g-38",
+        "date": "12-22-2026",
+        "status": "Final",
+        "away": "Moore County",
+        "home": "Community",
+        "as": 55,
+        "hs": 41
+      },
+      {
+        "id": "g-39",
+        "date": "12-22-2026",
+        "status": "Final",
+        "away": "Sheffield (AL)",
+        "home": "Loretto",
+        "as": 17,
+        "hs": 59
+      },
+      {
+        "id": "g-40",
+        "date": "12-22-2026",
+        "status": "Final",
+        "away": "LaVergne",
+        "home": "Springfield",
+        "as": 21,
+        "hs": 60
+      },
+      {
+        "id": "g-41",
+        "date": "12-22-2026",
+        "status": "Final",
+        "away": "Logan County (KY)",
+        "home": "Station Camp",
+        "as": 47,
+        "hs": 48
+      },
+      {
+        "id": "g-42",
+        "date": "12-22-2026",
+        "status": "12:00 PM",
+        "away": "Moore (OK)",
+        "home": "Stewarts Creek",
+        "as": null,
+        "hs": null
+      },
+      {
+        "id": "g-43",
+        "date": "12-22-2026",
+        "status": "Final",
+        "away": "Warren County",
+        "home": "Maplewood",
+        "as": 40,
+        "hs": 25
+      },
+      {
+        "id": "g-44",
+        "date": "12-22-2026",
+        "status": "6:30 PM",
+        "away": "Zion Christian",
+        "home": "Mt. Pleasant",
+        "as": null,
+        "hs": null
+      },
+      {
+        "id": "g-45",
+        "date": "12-22-2026",
+        "status": "Final",
+        "away": "Hutchison School",
+        "home": "Oakland",
+        "as": 60,
+        "hs": 63
+      },
+      {
+        "id": "g-46",
+        "date": "12-22-2026",
+        "status": "3:30 PM",
+        "away": "Franklin Classical",
+        "home": "Santa Fe",
+        "as": null,
+        "hs": null
+      },
+      {
+        "id": "g-47",
+        "date": "12-22-2026",
+        "status": "Final",
+        "away": "Centennial",
+        "home": "Siegel",
+        "as": 9,
+        "hs": 58
+      },
+      {
+        "id": "g-48",
+        "date": "12-22-2026",
+        "status": "Final",
+        "away": "Giles County",
+        "home": "Nolensville",
+        "as": 26,
+        "hs": 65
+      },
+      {
+        "id": "g-49",
+        "date": "12-22-2026",
+        "status": "Final",
+        "away": "Franklin-Simpson (KY)",
+        "home": "Wayne County",
+        "as": 40,
+        "hs": 49
+      },
+      {
+        "id": "g-50",
+        "date": "12-22-2026",
+        "status": "6:00 PM",
+        "away": "Summertown",
+        "home": "Lawrence County",
+        "as": null,
+        "hs": null
+      },
+      {
+        "id": "g-51",
+        "date": "12-22-2026",
+        "status": "Final",
+        "away": "Lake Norman (NC)",
+        "home": "Page",
+        "as": 36,
+        "hs": 67
+      },
+      {
+        "id": "g-52",
+        "date": "12-22-2026",
+        "status": "Scheduled",
+        "away": "TBD",
+        "home": "Kirkwood",
+        "as": null,
+        "hs": null
+      },
+      {
+        "id": "g-53",
+        "date": "12-22-2026",
+        "status": "Scheduled",
+        "away": "Dyer County",
+        "home": "Gibson County",
+        "as": null,
+        "hs": null
+      },
+      {
+        "id": "g-54",
+        "date": "12-22-2026",
+        "status": "1:30 PM",
+        "away": "Peabody",
+        "home": "Jackson North Side",
+        "as": null,
+        "hs": null
+      },
+      {
+        "id": "g-55",
+        "date": "12-22-2026",
+        "status": "Final",
+        "away": "Shelbyville",
+        "home": "Jackson South Side",
+        "as": 48,
+        "hs": 55
+      },
+      {
+        "id": "g-56",
+        "date": "12-22-2026",
+        "status": "6:00 PM",
+        "away": "Crockett County",
+        "home": "Ripley",
+        "as": null,
+        "hs": null
+      },
+      {
+        "id": "g-57",
+        "date": "12-22-2026",
+        "status": "Final",
+        "away": "Prov15ion Academy (FL)",
+        "home": "Westview",
+        "as": 42,
+        "hs": 68
+      },
+      {
+        "id": "g-58",
+        "date": "12-22-2026",
+        "status": "6:00 PM",
+        "away": "Haywood",
+        "home": "Bolivar Central",
+        "as": null,
+        "hs": null
+      },
+      {
+        "id": "g-59",
+        "date": "12-22-2026",
+        "status": "6:00 PM",
+        "away": "Olive Branch (MS)",
+        "home": "Whitehaven",
+        "as": null,
+        "hs": null
+      },
+      {
+        "id": "g-60",
+        "date": "12-22-2026",
+        "status": "Final",
+        "away": "Scottsboro (AL)",
+        "home": "Girls Preparatory School",
+        "as": 67,
+        "hs": 57
+      },
+      {
+        "id": "g-61",
+        "date": "12-22-2026",
+        "status": "Final",
+        "away": "Marshall County (KY)",
+        "home": "Lipscomb Academy",
+        "as": 36,
+        "hs": 64
+      },
+      {
+        "id": "g-62",
+        "date": "12-22-2026",
+        "status": "Final",
+        "away": "Maryville",
+        "home": "CAK",
+        "as": 42,
+        "hs": 64
+      },
+      {
+        "id": "g-63",
+        "date": "12-22-2026",
+        "status": "Final",
+        "away": "Pineville (KY)",
+        "home": "Boyd Buchanan",
+        "as": 76,
+        "hs": 65
+      },
+      {
+        "id": "g-64",
+        "date": "12-22-2026",
+        "status": "Final",
+        "away": "North Laurel (KY)",
+        "home": "Notre Dame",
+        "as": 43,
+        "hs": 52
+      },
+      {
+        "id": "g-65",
+        "date": "12-22-2026",
+        "status": "Final",
+        "away": "Pearl Cohn",
+        "home": "BGA",
+        "as": 52,
+        "hs": 46
+      },
+      {
+        "id": "g-66",
+        "date": "12-22-2026",
+        "status": "Final",
+        "away": "Jackson County (KY)",
+        "home": "Franklin Christian",
+        "as": 46,
+        "hs": 44
+      },
+      {
+        "id": "g-67",
+        "date": "12-22-2026",
+        "status": "Final",
+        "away": "Landrum (SC)",
+        "home": "Providence Christian",
+        "as": 43,
+        "hs": 50
+      },
+      {
+        "id": "g-68",
+        "date": "12-22-2026",
+        "status": "Final",
+        "away": "Hazel Green (AL)",
+        "home": "Webb School",
+        "as": 46,
+        "hs": 64
+      },
+      {
+        "id": "g-69",
+        "date": "12-22-2026",
+        "status": "Final",
+        "away": "Perry County Central (KY)",
+        "home": "Nashville Christian",
+        "as": 51,
+        "hs": 58
+      },
+      {
+        "id": "g-70",
+        "date": "12-22-2026",
+        "status": "6:00 PM",
+        "away": "Stone Memorial",
+        "home": "USJ",
+        "as": null,
+        "hs": null
+      },
+      {
+        "id": "g-71",
+        "date": "12-22-2026",
+        "status": "6:00 PM",
+        "away": "Claiborne",
+        "home": "Knoxville Ambassadors",
+        "as": null,
+        "hs": null
+      }
+    ]
+  },
+  "boys": {
+    "games": [
+      {
+        "id": "b-1",
+        "date": "12-22-2026",
+        "status": "7:30 PM",
+        "away": "Hardin County",
+        "home": "Central (AL)",
+        "as": null,
+        "hs": null
+      },
+      {
+        "id": "b-2",
+        "date": "12-22-2026",
+        "status": "Scheduled",
+        "away": "Volunteer",
+        "home": "Gate City (VA)",
+        "as": null,
+        "hs": null
+      },
+      {
+        "id": "b-3",
+        "date": "12-22-2026",
+        "status": "Scheduled",
+        "away": "Tennessee",
+        "home": "Virginia (VA)",
+        "as": null,
+        "hs": null
+      },
+      {
+        "id": "b-4",
+        "date": "12-22-2026",
+        "status": "Scheduled",
+        "away": "Chuckey-Doak",
+        "home": "Cloudland",
+        "as": null,
+        "hs": null
+      },
+      {
+        "id": "b-5",
+        "date": "12-22-2026",
+        "status": "Final",
+        "away": "St. Thomas More (LA)",
+        "home": "Dobyns-Bennett",
+        "as": 50,
+        "hs": 87
+      },
+      {
+        "id": "b-6",
+        "date": "12-22-2026",
+        "status": "Scheduled",
+        "away": "Tri-Cities Christian",
+        "home": "Elizabethton",
+        "as": null,
+        "hs": null
+      },
+      {
+        "id": "b-7",
+        "date": "12-22-2026",
+        "status": "Final",
+        "away": "Nashville Christian",
+        "home": "Hampton",
+        "as": 74,
+        "hs": 77
+      },
+      {
+        "id": "b-8",
+        "date": "12-22-2026",
+        "status": "Final",
+        "away": "Daniel Boone",
+        "home": "Cosby",
+        "as": 73,
+        "hs": 48
+      },
+      {
+        "id": "b-9",
+        "date": "12-22-2026",
+        "status": "Final",
+        "away": "Bell County (KY)",
+        "home": "Grainger",
+        "as": 64,
+        "hs": 55
+      },
+      {
+        "id": "b-10",
+        "date": "12-22-2026",
+        "status": "Final",
+        "away": "Knoxville Webb",
+        "home": "Greeneville",
+        "as": 66,
+        "hs": 62
+      },
+      {
+        "id": "b-11",
+        "date": "12-22-2026",
+        "status": "Scheduled",
+        "away": "TBD",
+        "home": "Hancock County",
+        "as": null,
+        "hs": null
+      },
+      {
+        "id": "b-12",
+        "date": "12-22-2026",
+        "status": "Final",
+        "away": "Elliott County (KY)",
+        "home": "Hancock County",
+        "as": 60,
+        "hs": 66
+      },
+      {
+        "id": "b-13",
+        "date": "12-22-2026",
+        "status": "Scheduled",
+        "away": "West Greene",
+        "home": "Jefferson County",
+        "as": null,
+        "hs": null
+      },
+      {
+        "id": "b-14",
+        "date": "12-22-2026",
+        "status": "Final",
+        "away": "Pickett County",
+        "home": "Powell",
+        "as": 75,
+        "hs": 51
+      },
+      {
+        "id": "b-15",
+        "date": "12-22-2026",
+        "status": "7:00 PM",
+        "away": "William Blount",
+        "home": "Anderson County",
+        "as": null,
+        "hs": null
+      },
+      {
+        "id": "b-16",
+        "date": "12-22-2026",
+        "status": "Scheduled",
+        "away": "TBA",
+        "home": "Rhea County",
+        "as": null,
+        "hs": null
+      },
+      {
+        "id": "b-17",
+        "date": "12-22-2026",
+        "status": "4:30 PM",
+        "away": "TBD",
+        "home": "Scott",
+        "as": null,
+        "hs": null
+      },
+      {
+        "id": "b-18",
+        "date": "12-22-2026",
+        "status": "Final",
+        "away": "Columbia",
+        "home": "Coffee County",
+        "as": 46,
+        "hs": 69
+      },
+      {
+        "id": "b-19",
+        "date": "12-22-2026",
+        "status": "11:30 AM",
+        "away": "Mt. Juliet",
+        "home": "Warren County",
+        "as": null,
+        "hs": null
+      },
+      {
+        "id": "b-20",
+        "date": "12-22-2026",
+        "status": "Final",
+        "away": "Grundy County",
+        "home": "Whitwell",
+        "as": 2,
+        "hs": 0
+      },
+      {
+        "id": "b-21",
+        "date": "12-22-2026",
+        "status": "Final",
+        "away": "Valley (KY)",
+        "home": "Beech",
+        "as": 35,
+        "hs": 48
+      },
+      {
+        "id": "b-22",
+        "date": "12-22-2026",
+        "status": "6:00 PM",
+        "away": "John Overton",
+        "home": "Green Hill",
+        "as": null,
+        "hs": null
+      },
+      {
+        "id": "b-23",
+        "date": "12-22-2026",
+        "status": "6:00 PM",
+        "away": "Franklin Grace",
+        "home": "Lebanon",
+        "as": null,
+        "hs": null
+      },
+      {
+        "id": "b-24",
+        "date": "12-22-2026",
+        "status": "Final",
+        "away": "Pearl Cohn",
+        "home": "Livingston Academy",
+        "as": 51,
+        "hs": 35
+      },
+      {
+        "id": "b-25",
+        "date": "12-22-2026",
+        "status": "Scheduled",
+        "away": "",
+        "home": "Stone Memorial",
+        "as": null,
+        "hs": null
+      },
+      {
+        "id": "b-26",
+        "date": "12-22-2026",
+        "status": "Scheduled",
+        "away": "Watertown",
+        "home": "White County",
+        "as": null,
+        "hs": null
+      },
+      {
+        "id": "b-27",
+        "date": "12-22-2026",
+        "status": "11:30 AM",
+        "away": "Clarksville Christian",
+        "home": "DeKalb County",
+        "as": null,
+        "hs": null
+      },
+      {
+        "id": "b-28",
+        "date": "12-22-2026",
+        "status": "7:30 PM",
+        "away": "Moore County",
+        "home": "Community",
+        "as": null,
+        "hs": null
+      },
+      {
+        "id": "b-29",
+        "date": "12-22-2026",
+        "status": "7:30 PM",
+        "away": "Sheffield (AL)",
+        "home": "Loretto",
+        "as": null,
+        "hs": null
+      },
+      {
+        "id": "b-30",
+        "date": "12-22-2026",
+        "status": "Final",
+        "away": "Blackman",
+        "home": "Springfield",
+        "as": 36,
+        "hs": 42
+      },
+      {
+        "id": "b-31",
+        "date": "12-22-2026",
+        "status": "Final",
+        "away": "Smyrna",
+        "home": "Station Camp",
+        "as": 44,
+        "hs": 59
+      },
+      {
+        "id": "b-32",
+        "date": "12-22-2026",
+        "status": "Final",
+        "away": "Zion Christian",
+        "home": "Culleoka",
+        "as": 86,
+        "hs": 51
+      },
+      {
+        "id": "b-33",
+        "date": "12-22-2026",
+        "status": "8:00 PM",
+        "away": "East Hickman",
+        "home": "Mt. Pleasant",
+        "as": null,
+        "hs": null
+      },
+      {
+        "id": "b-34",
+        "date": "12-22-2026",
+        "status": "9:00 AM",
+        "away": "Cookeville",
+        "home": "Rockvale",
+        "as": null,
+        "hs": null
+      },
+      {
+        "id": "b-35",
+        "date": "12-22-2026",
+        "status": "5:00 PM",
+        "away": "Franklin Classical",
+        "home": "Santa Fe",
+        "as": null,
+        "hs": null
+      },
+      {
+        "id": "b-36",
+        "date": "12-22-2026",
+        "status": "Final",
+        "away": "Sparkman (AL)",
+        "home": "Siegel",
+        "as": 69,
+        "hs": 55
+      },
+      {
+        "id": "b-37",
+        "date": "12-22-2026",
+        "status": "7:30 PM",
+        "away": "Liberty Creek",
+        "home": "Creek Wood",
+        "as": null,
+        "hs": null
+      },
+      {
+        "id": "b-38",
+        "date": "12-22-2026",
+        "status": "5:30 PM",
+        "away": "University School of Nashville",
+        "home": "Nolensville",
+        "as": null,
+        "hs": null
+      },
+      {
+        "id": "b-39",
+        "date": "12-22-2026",
+        "status": "Final",
+        "away": "Tipton-Rosemark",
+        "home": "Perry County",
+        "as": 55,
+        "hs": 78
+      },
+      {
+        "id": "b-40",
+        "date": "12-22-2026",
+        "status": "Final",
+        "away": "Logan County (KY)",
+        "home": "Wayne County",
+        "as": 59,
+        "hs": 51
+      },
+      {
+        "id": "b-41",
+        "date": "12-22-2026",
+        "status": "Final",
+        "away": "Concord Christian",
+        "home": "Franklin County",
+        "as": 54,
+        "hs": 75
+      },
+      {
+        "id": "b-42",
+        "date": "12-22-2026",
+        "status": "Final",
+        "away": "Harriman",
+        "home": "Giles County",
+        "as": 47,
+        "hs": 75
+      },
+      {
+        "id": "b-43",
+        "date": "12-22-2026",
+        "status": "7:30 PM",
+        "away": "Summertown",
+        "home": "Lawrence County",
+        "as": null,
+        "hs": null
+      },
+      {
+        "id": "b-44",
+        "date": "12-22-2026",
+        "status": "Final",
+        "away": "Wooddale",
+        "home": "Summit",
+        "as": 37,
+        "hs": 63
+      },
+      {
+        "id": "b-45",
+        "date": "12-22-2026",
+        "status": "4:30 PM",
+        "away": "McKenzie",
+        "home": "Bradford",
+        "as": null,
+        "hs": null
+      },
+      {
+        "id": "b-46",
+        "date": "12-22-2026",
+        "status": "Final",
+        "away": "Eagleville",
+        "home": "Clarksville",
+        "as": 46,
+        "hs": 47
+      },
+      {
+        "id": "b-47",
+        "date": "12-22-2026",
+        "status": "7:30 PM",
+        "away": "Chester County",
+        "home": "Dyer County",
+        "as": null,
+        "hs": null
+      },
+      {
+        "id": "b-48",
+        "date": "12-22-2026",
+        "status": "Final",
+        "away": "Stewarts Creek",
+        "home": "Humboldt",
+        "as": 57,
+        "hs": 59
+      },
+      {
+        "id": "b-49",
+        "date": "12-22-2026",
+        "status": "Scheduled",
+        "away": "Halls (West TN)",
+        "home": "Gibson County",
+        "as": null,
+        "hs": null
+      },
+      {
+        "id": "b-50",
+        "date": "12-22-2026",
+        "status": "3:00 PM",
+        "away": "Fulton County (KY)",
+        "home": "Peabody",
+        "as": null,
+        "hs": null
+      },
+      {
+        "id": "b-51",
+        "date": "12-22-2026",
+        "status": "7:30 PM",
+        "away": "Crockett County",
+        "home": "Ripley",
+        "as": null,
+        "hs": null
+      },
+      {
+        "id": "b-52",
+        "date": "12-22-2026",
+        "status": "Final",
+        "away": "Belfry (KY)",
+        "home": "Westview",
+        "as": 58,
+        "hs": 70
+      },
+      {
+        "id": "b-53",
+        "date": "12-22-2026",
+        "status": "7:30 PM",
+        "away": "Haywood",
+        "home": "Bolivar Central",
+        "as": null,
+        "hs": null
+      },
+      {
+        "id": "b-54",
+        "date": "12-22-2026",
+        "status": "7:00 PM",
+        "away": "Rossville Christian",
+        "home": "Christian Brothers High",
+        "as": null,
+        "hs": null
+      },
+      {
+        "id": "b-55",
+        "date": "12-22-2026",
+        "status": "Scheduled",
+        "away": "TBD",
+        "home": "Knoxville Catholic",
+        "as": null,
+        "hs": null
+      },
+      {
+        "id": "b-56",
+        "date": "12-22-2026",
+        "status": "6:00 PM",
+        "away": "Karns",
+        "home": "First Baptist Academy",
+        "as": null,
+        "hs": null
+      },
+      {
+        "id": "b-57",
+        "date": "12-22-2026",
+        "status": "Final",
+        "away": "Independence",
+        "home": "Columbia Academy",
+        "as": 83,
+        "hs": 53
+      },
+      {
+        "id": "b-58",
+        "date": "12-22-2026",
+        "status": "Final",
+        "away": "Signal Mountain",
+        "home": "Franklin Christian",
+        "as": 26,
+        "hs": 43
+      },
+      {
+        "id": "b-59",
+        "date": "12-22-2026",
+        "status": "6:00 PM",
+        "away": "Mayfield (KY)",
+        "home": "Clarksville Academy",
+        "as": null,
+        "hs": null
+      },
+      {
+        "id": "b-60",
+        "date": "12-22-2026",
+        "status": "2:30 PM",
+        "away": "Washburn",
+        "home": "Fayette Academy",
+        "as": null,
+        "hs": null
+      },
+      {
+        "id": "b-61",
+        "date": "12-22-2026",
+        "status": "6:00 PM",
+        "away": "Middle Tennessee Christian",
+        "home": "USJ",
+        "as": null,
+        "hs": null
+      },
+      {
+        "id": "b-62",
+        "date": "12-22-2026",
+        "status": "7:30 PM",
+        "away": "Claiborne",
+        "home": "Knoxville Ambassadors",
+        "as": null,
+        "hs": null
+      }
+    ]
+  }
+}
