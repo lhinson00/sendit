@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-23T19:30:45-06:00",
+  "asOf": "2026-12-23T21:39:00-06:00",
   "sport": "basketball",
   "girls": {
     "games": [
@@ -231,11 +231,11 @@
       {
         "id": "g-26",
         "date": "12-23-2026",
-        "status": "4:00 PM",
+        "status": "Final",
         "away": "Union (VA)",
         "home": "Boyd Buchanan",
-        "as": null,
-        "hs": null
+        "as": 73,
+        "hs": 66
       },
       {
         "id": "g-27",
@@ -307,11 +307,11 @@
       {
         "id": "b-1",
         "date": "12-23-2026",
-        "status": "Scheduled",
+        "status": "Final",
         "away": "Tri-Cities Christian",
         "home": "Daniel Boone",
-        "as": null,
-        "hs": null
+        "as": 71,
+        "hs": 52
       },
       {
         "id": "b-2",
@@ -416,31 +416,49 @@
         "id": "b-13",
         "date": "12-23-2026",
         "status": "Final",
+        "away": "Watertown",
+        "home": "Livingston Academy",
+        "as": 48,
+        "hs": 61
+      },
+      {
+        "id": "b-14",
+        "date": "12-23-2026",
+        "status": "Final",
         "away": "Clarksville Christian",
         "home": "Mt. Juliet",
         "as": 51,
         "hs": 63
       },
       {
-        "id": "b-14",
-        "date": "12-23-2026",
-        "status": "Halftime",
-        "away": "William Blount",
-        "home": "Pickett County",
-        "as": 34,
-        "hs": 37
-      },
-      {
         "id": "b-15",
         "date": "12-23-2026",
+        "status": "Final",
+        "away": "William Blount",
+        "home": "Pickett County",
+        "as": 57,
+        "hs": 70
+      },
+      {
+        "id": "b-16",
+        "date": "12-23-2026",
         "status": "Scheduled",
-        "away": "Pearl Cohn",
-        "home": "White County",
+        "away": "Stone Memorial",
+        "home": "TBD",
         "as": null,
         "hs": null
       },
       {
-        "id": "b-16",
+        "id": "b-17",
+        "date": "12-23-2026",
+        "status": "Final",
+        "away": "Pearl Cohn",
+        "home": "White County",
+        "as": 61,
+        "hs": 68
+      },
+      {
+        "id": "b-18",
         "date": "12-23-2026",
         "status": "Final",
         "away": "Sparkman (AL)",
@@ -449,7 +467,7 @@
         "hs": 53
       },
       {
-        "id": "b-17",
+        "id": "b-19",
         "date": "12-23-2026",
         "status": "Final",
         "away": "Calvary Christian (KY)",
@@ -458,7 +476,7 @@
         "hs": 53
       },
       {
-        "id": "b-18",
+        "id": "b-20",
         "date": "12-23-2026",
         "status": "Final",
         "away": "Boyd Buchanan",
@@ -467,16 +485,16 @@
         "hs": 37
       },
       {
-        "id": "b-19",
+        "id": "b-21",
         "date": "12-23-2026",
-        "status": "4:00 PM",
+        "status": "Final",
         "away": "Warren County",
         "home": "Summit",
-        "as": null,
-        "hs": null
+        "as": 49,
+        "hs": 70
       },
       {
-        "id": "b-20",
+        "id": "b-22",
         "date": "12-23-2026",
         "status": "Final",
         "away": "Greensboro Day (NC)",
@@ -485,7 +503,7 @@
         "hs": 50
       },
       {
-        "id": "b-21",
+        "id": "b-23",
         "date": "12-23-2026",
         "status": "11:30 AM",
         "away": "Columbia",
@@ -494,7 +512,7 @@
         "hs": null
       },
       {
-        "id": "b-22",
+        "id": "b-24",
         "date": "12-23-2026",
         "status": "5:00 PM",
         "away": "Rossville Christian",
@@ -503,7 +521,7 @@
         "hs": null
       },
       {
-        "id": "b-23",
+        "id": "b-25",
         "date": "12-23-2026",
         "status": "2:00 PM",
         "away": "Pope John Paul II",
