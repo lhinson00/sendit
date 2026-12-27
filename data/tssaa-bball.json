@@ -1,10 +1,156 @@
 {
-  "asOf": "2026-12-25T21:40:05-06:00",
+  "asOf": "2026-12-26T19:30:00-06:00",
   "sport": "basketball",
   "girls": {
-    "games": []
+    "games": [
+      {
+        "id": "898980",
+        "date": "12-26-2026",
+        "status": "Final",
+        "away": "Dobyns-Bennett",
+        "home": "Chuckey-Doak",
+        "as": 96,
+        "hs": 29
+      },
+      {
+        "id": "901369",
+        "date": "12-26-2026",
+        "status": "Final",
+        "away": "CAK",
+        "home": "Daniel Boone",
+        "as": 73,
+        "hs": 55
+      },
+      {
+        "id": "901368",
+        "date": "12-26-2026",
+        "status": "2nd Qt. 8:00",
+        "away": "Elizabethton",
+        "home": "North Greene",
+        "as": 4,
+        "hs": 8
+      },
+      {
+        "id": "901376",
+        "date": "12-26-2026",
+        "status": "8:30 PM",
+        "away": "Knoxville Catholic",
+        "home": "Cherokee",
+        "as": null,
+        "hs": null
+      }
+    ]
   },
   "boys": {
-    "games": []
+    "games": [
+      {
+        "id": "896155",
+        "date": "12-26-2026",
+        "status": "Scheduled",
+        "away": "Walker Valley",
+        "home": "Christian Heritage School (GA)",
+        "as": null,
+        "hs": null
+      },
+      {
+        "id": "900547",
+        "date": "12-26-2026",
+        "status": "Scheduled",
+        "away": "TBD",
+        "home": "Daniel Boone",
+        "as": null,
+        "hs": null
+      },
+      {
+        "id": "898332",
+        "date": "12-26-2026",
+        "status": "Scheduled",
+        "away": "Knoxville Catholic",
+        "home": "Hampton",
+        "as": null,
+        "hs": null
+      },
+      {
+        "id": "901733",
+        "date": "12-26-2026",
+        "status": "Scheduled",
+        "away": "West Greene",
+        "home": "Happy Valley",
+        "as": null,
+        "hs": null
+      },
+      {
+        "id": "914796",
+        "date": "12-26-2026",
+        "status": "Final",
+        "away": "Knoxville Grace",
+        "home": "Science Hill",
+        "as": 42,
+        "hs": 51
+      },
+      {
+        "id": "898358",
+        "date": "12-26-2026",
+        "status": "Final",
+        "away": "Tri-Cities Christian",
+        "home": "Sullivan East",
+        "as": 96,
+        "hs": 53
+      },
+      {
+        "id": "898550",
+        "date": "12-26-2026",
+        "status": "Final",
+        "away": "Upperman",
+        "home": "Tennessee",
+        "as": 87,
+        "hs": 62
+      },
+      {
+        "id": "898442",
+        "date": "12-26-2026",
+        "status": "Final",
+        "away": "Concord Academy (NC)",
+        "home": "Cherokee",
+        "as": 106,
+        "hs": 30
+      },
+      {
+        "id": "898431",
+        "date": "12-26-2026",
+        "status": "Final",
+        "away": "Coral Glades (FL)",
+        "home": "Greeneville",
+        "as": 81,
+        "hs": 52
+      },
+      {
+        "id": "914794",
+        "date": "12-26-2026",
+        "status": "Final",
+        "away": "Virginia (VA)",
+        "home": "Volunteer",
+        "as": 71,
+        "hs": 64
+      },
+      {
+        "id": "900186",
+        "date": "12-26-2026",
+        "status": "Scheduled",
+        "away": "Mount St. Joseph (MD)",
+        "home": "Pickett County",
+        "as": null,
+        "hs": null
+      },
+      {
+        "id": "898484",
+        "date": "12-26-2026",
+        "status": "Final",
+        "away": "Sullivan East",
+        "home": "Tri-Cities Christian",
+        "as": 53,
+        "hs": 98
+      }
+    ]
   }
 }
