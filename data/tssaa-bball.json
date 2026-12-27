@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-26T19:30:00-06:00",
+  "asOf": "2026-12-26T21:30:00-06:00",
   "sport": "basketball",
   "girls": {
     "games": [
@@ -24,20 +24,20 @@
       {
         "id": "901368",
         "date": "12-26-2026",
-        "status": "2nd Qt. 8:00",
+        "status": "Final",
         "away": "Elizabethton",
         "home": "North Greene",
-        "as": 4,
-        "hs": 8
+        "as": 42,
+        "hs": 57
       },
       {
         "id": "901376",
         "date": "12-26-2026",
-        "status": "8:30 PM",
+        "status": "Final",
         "away": "Knoxville Catholic",
         "home": "Cherokee",
-        "as": null,
-        "hs": null
+        "as": 71,
+        "hs": 58
       }
     ]
   },
@@ -64,11 +64,11 @@
       {
         "id": "898332",
         "date": "12-26-2026",
-        "status": "Scheduled",
+        "status": "Final",
         "away": "Knoxville Catholic",
         "home": "Hampton",
-        "as": null,
-        "hs": null
+        "as": 75,
+        "hs": 66
       },
       {
         "id": "901733",
