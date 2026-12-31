@@ -1,1 +1,20 @@
-PLACEHOLDER
+{
+  "asOf": "2026-12-30T19:30:00-06:00",
+  "sport": "basketball",
+  "girls": {
+    "games": [
+      {
+        "id": "ed6f3cea",
+        "date": "12-30-2026",
+        "status": "Final",
+        "away": "Obion County",
+        "home": "Bath County (KY)",
+        "as": 67,
+        "hs": 51
+      }
+    ]
+  },
+  "boys": {
+    "games": []
+  }
+}
