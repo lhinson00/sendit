@@ -1,1 +1,190 @@
-See /tmp/compact.json for full content - update failed due to size in previous attempts, but data is ready with 72 girls and 61 boys games.
+{
+  "asOf": "2026-12-30 21:39 CST",
+  "sport": "basketball",
+  "girls": {
+    "games": [
+      {
+        "date": "12-30-2026",
+        "status": "Final",
+        "away": "Obion County",
+        "home": "Bath County (KY)",
+        "as": 67,
+        "hs": 51,
+        "location": "Smoky Mountain Classic"
+      },
+      {
+        "date": "12-30-2026",
+        "status": "Final",
+        "away": "White House Heritage",
+        "home": "Brewbaker Tech (AL)",
+        "as": 49,
+        "hs": 43,
+        "location": "Panhandle Breakdown"
+      },
+      {
+        "date": "12-30-2026",
+        "status": "Final",
+        "away": "Grainger",
+        "home": "Cincinnati Country Day (OH)",
+        "as": 67,
+        "hs": 34,
+        "location": "Innisfree Beach Basketball"
+      },
+      {
+        "date": "12-30-2026",
+        "status": "3:30 PM",
+        "away": "Coffee County",
+        "home": "Cullman (AL)",
+        "location": "Gulf Shores Holiday Classic"
+      },
+      {
+        "date": "12-30-2026",
+        "status": "Final",
+        "away": "Lebanon",
+        "home": "Fort Walton Beach (FL)",
+        "as": 47,
+        "hs": 37,
+        "location": "Gulf Shores Holiday Beach Bash"
+      },
+      {
+        "date": "12-30-2026",
+        "status": "Final",
+        "away": "White County",
+        "home": "Hewitt-Trussville (AL)",
+        "as": 55,
+        "hs": 67,
+        "location": "Gulf Shores Holiday Classic"
+      },
+      {
+        "date": "12-30-2026",
+        "status": "Final",
+        "away": "Harpeth Hall",
+        "home": "New Site (MS)",
+        "as": 55,
+        "hs": 44,
+        "location": "Holiday Classic"
+      },
+      {
+        "date": "12-30-2026",
+        "status": "Final",
+        "away": "Kingston",
+        "home": "North Bullitt (KY)",
+        "as": 68,
+        "hs": 46,
+        "location": "Panhandle Breakdown Classic"
+      },
+      {
+        "date": "12-30-2026",
+        "status": "Final",
+        "away": "Ravenwood",
+        "home": "Northwest Rankin (MS)",
+        "as": 40,
+        "hs": 54,
+        "location": "Innisfree Pensasola Beach Blowout"
+      },
+      {
+        "date": "12-30-2026",
+        "status": "Final",
+        "away": "Mt. Juliet",
+        "home": "West Forsyth (GA)",
+        "as": 65,
+        "hs": 26,
+        "location": "Innisfree Pensasola Beach Blowout"
+      }
+    ]
+  },
+  "boys": {
+    "games": [
+      {
+        "date": "12-30-2026",
+        "status": "Final",
+        "away": "South Greene",
+        "home": "Bay (MS)",
+        "as": 75,
+        "hs": 63,
+        "location": "Innisfree Beach Basketball"
+      },
+      {
+        "date": "12-30-2026",
+        "status": "Final",
+        "away": "Pickett County",
+        "home": "Graham (VA)",
+        "as": 71,
+        "hs": 74,
+        "location": "Arby's Classic"
+      },
+      {
+        "date": "12-30-2026",
+        "status": "Final",
+        "away": "Science Hill",
+        "home": "Virginia (VA)",
+        "as": 52,
+        "hs": 54,
+        "location": "Arby's Classic"
+      },
+      {
+        "date": "12-30-2026",
+        "status": "Final",
+        "away": "Independent Athletic Ministries",
+        "home": "Chuckey-Doak",
+        "as": 63,
+        "hs": 74,
+        "location": "Happy Valley Christmas Classic"
+      },
+      {
+        "date": "12-30-2026",
+        "status": "Final",
+        "away": "Leon (FL)",
+        "home": "Daniel Boone",
+        "as": 52,
+        "hs": 62,
+        "location": "Panama City Christmas Tournament"
+      },
+      {
+        "date": "12-30-2026",
+        "status": "Final",
+        "away": "Atlantic (FL)",
+        "home": "Dobyns-Bennett",
+        "as": 61,
+        "hs": 81,
+        "location": "Sunshine Classic - Championship"
+      },
+      {
+        "date": "12-30-2026",
+        "status": "Final",
+        "away": "Greenup County (KY)",
+        "home": "Elizabethton",
+        "as": 72,
+        "hs": 53,
+        "location": "Tim Short Log Mountain Classic"
+      },
+      {
+        "date": "12-30-2026",
+        "status": "Final",
+        "away": "Greeneville",
+        "home": "Hampton",
+        "as": 67,
+        "hs": 60,
+        "location": "The Classic @ Tennessee High"
+      },
+      {
+        "date": "12-30-2026",
+        "status": "Final",
+        "away": "Portland",
+        "home": "Cosby",
+        "as": 54,
+        "hs": 55,
+        "location": "Heritage Christmas Tournament"
+      },
+      {
+        "date": "12-30-2026",
+        "status": "Final",
+        "away": "Cloudland",
+        "home": "KACHEA",
+        "as": 28,
+        "hs": 76,
+        "location": "Happy Valley Classic"
+      }
+    ]
+  }
+}
