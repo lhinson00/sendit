@@ -1,189 +1,137 @@
 {
-  "asOf": "2026-12-30 21:39 CST",
+  "asOf": "2026-12-31 19:30 CST",
   "sport": "basketball",
   "girls": {
     "games": [
       {
-        "date": "12-30-2026",
-        "status": "Final",
-        "away": "Obion County",
-        "home": "Bath County (KY)",
-        "as": 67,
-        "hs": 51,
-        "location": "Smoky Mountain Classic"
+        "id": "g1",
+        "date": "12-31-2026",
+        "status": "4:00 PM",
+        "away": "Columbia Academy",
+        "home": "Springstead (FL)",
+        "location": "Tampa Christmas Invitational"
       },
       {
-        "date": "12-30-2026",
+        "id": "g2",
+        "date": "12-31-2026",
         "status": "Final",
-        "away": "White House Heritage",
-        "home": "Brewbaker Tech (AL)",
-        "as": 49,
-        "hs": 43,
-        "location": "Panhandle Breakdown"
+        "away": "Galax (VA)",
+        "home": "Dobyns-Bennett",
+        "as": 64,
+        "hs": 76,
+        "location": "Andrew Johnson Bank Ladies Classic"
       },
       {
-        "date": "12-30-2026",
+        "id": "g3",
+        "date": "12-31-2026",
         "status": "Final",
-        "away": "Grainger",
-        "home": "Cincinnati Country Day (OH)",
-        "as": 67,
-        "hs": 34,
-        "location": "Innisfree Beach Basketball"
+        "away": "Clovis West (CA)",
+        "home": "Sevier County",
+        "as": 60,
+        "hs": 56,
+        "location": "Andrew Johnson Ladies Classic Championship"
       },
       {
-        "date": "12-30-2026",
-        "status": "3:30 PM",
-        "away": "Coffee County",
-        "home": "Cullman (AL)",
-        "location": "Gulf Shores Holiday Classic"
+        "id": "g4",
+        "date": "12-31-2026",
+        "status": "Final",
+        "away": "Guntersville (AL)",
+        "home": "Bradley Central",
+        "as": 74,
+        "hs": 62,
+        "location": "Andrew Johnson Bank Ladies Classic"
       },
       {
-        "date": "12-30-2026",
+        "id": "g5",
+        "date": "12-31-2026",
         "status": "Final",
-        "away": "Lebanon",
-        "home": "Fort Walton Beach (FL)",
-        "as": 47,
-        "hs": 37,
-        "location": "Gulf Shores Holiday Beach Bash"
-      },
-      {
-        "date": "12-30-2026",
-        "status": "Final",
-        "away": "White County",
-        "home": "Hewitt-Trussville (AL)",
-        "as": 55,
-        "hs": 67,
-        "location": "Gulf Shores Holiday Classic"
-      },
-      {
-        "date": "12-30-2026",
-        "status": "Final",
-        "away": "Harpeth Hall",
-        "home": "New Site (MS)",
-        "as": 55,
-        "hs": 44,
-        "location": "Holiday Classic"
-      },
-      {
-        "date": "12-30-2026",
-        "status": "Final",
-        "away": "Kingston",
-        "home": "North Bullitt (KY)",
-        "as": 68,
-        "hs": 46,
-        "location": "Panhandle Breakdown Classic"
-      },
-      {
-        "date": "12-30-2026",
-        "status": "Final",
-        "away": "Ravenwood",
-        "home": "Northwest Rankin (MS)",
-        "as": 40,
-        "hs": 54,
-        "location": "Innisfree Pensasola Beach Blowout"
-      },
-      {
-        "date": "12-30-2026",
-        "status": "Final",
-        "away": "Mt. Juliet",
-        "home": "West Forsyth (GA)",
-        "as": 65,
-        "hs": 26,
-        "location": "Innisfree Pensasola Beach Blowout"
+        "away": "Owensboro Catholic (KY)",
+        "home": "Knoxville Catholic",
+        "as": 76,
+        "hs": 71,
+        "location": "Andrew Johnson Bank Ladies Classic"
       }
     ]
   },
   "boys": {
     "games": [
       {
-        "date": "12-30-2026",
+        "id": "b1",
+        "date": "12-31-2026",
         "status": "Final",
-        "away": "South Greene",
-        "home": "Bay (MS)",
-        "as": 75,
-        "hs": 63,
-        "location": "Innisfree Beach Basketball"
+        "away": "Cherokee",
+        "home": "Tennessee",
+        "as": 81,
+        "hs": 78,
+        "location": "The Classic"
       },
       {
-        "date": "12-30-2026",
+        "id": "b2",
+        "date": "12-31-2026",
         "status": "Final",
-        "away": "Pickett County",
-        "home": "Graham (VA)",
-        "as": 71,
-        "hs": 74,
-        "location": "Arby's Classic"
+        "away": "Gray Collegiate (SC)",
+        "home": "Greeneville",
+        "as": 56,
+        "hs": 46,
+        "location": "The Classic 6th Place"
       },
       {
-        "date": "12-30-2026",
+        "id": "b3",
+        "date": "12-31-2026",
         "status": "Final",
-        "away": "Science Hill",
-        "home": "Virginia (VA)",
-        "as": 52,
-        "hs": 54,
-        "location": "Arby's Classic"
+        "away": "Houston Christian (TX)",
+        "home": "Upperman",
+        "as": 62,
+        "hs": 49,
+        "location": "The Classic Consolation"
       },
       {
-        "date": "12-30-2026",
-        "status": "Final",
-        "away": "Independent Athletic Ministries",
-        "home": "Chuckey-Doak",
-        "as": 63,
-        "hs": 74,
-        "location": "Happy Valley Christmas Classic"
+        "id": "b4",
+        "date": "12-31-2026",
+        "status": "7:00 PM",
+        "away": "St. Joseph (CA)",
+        "home": "Bartlett",
+        "location": "The Classic Championship"
       },
       {
-        "date": "12-30-2026",
+        "id": "b5",
+        "date": "12-31-2026",
         "status": "Final",
-        "away": "Leon (FL)",
-        "home": "Daniel Boone",
-        "as": 52,
-        "hs": 62,
-        "location": "Panama City Christmas Tournament"
-      },
-      {
-        "date": "12-30-2026",
-        "status": "Final",
-        "away": "Atlantic (FL)",
-        "home": "Dobyns-Bennett",
-        "as": 61,
-        "hs": 81,
-        "location": "Sunshine Classic - Championship"
-      },
-      {
-        "date": "12-30-2026",
-        "status": "Final",
-        "away": "Greenup County (KY)",
-        "home": "Elizabethton",
-        "as": 72,
-        "hs": 53,
-        "location": "Tim Short Log Mountain Classic"
-      },
-      {
-        "date": "12-30-2026",
-        "status": "Final",
-        "away": "Greeneville",
-        "home": "Hampton",
-        "as": 67,
-        "hs": 60,
-        "location": "The Classic @ Tennessee High"
-      },
-      {
-        "date": "12-30-2026",
-        "status": "Final",
-        "away": "Portland",
-        "home": "Cosby",
+        "away": "Great Crossing (KY)",
+        "home": "Houston",
         "as": 54,
-        "hs": 55,
-        "location": "Heritage Christmas Tournament"
+        "hs": 64,
+        "location": "Battle For Nashville"
       },
       {
-        "date": "12-30-2026",
+        "id": "b6",
+        "date": "12-31-2026",
         "status": "Final",
-        "away": "Cloudland",
-        "home": "KACHEA",
-        "as": 28,
-        "hs": 76,
-        "location": "Happy Valley Classic"
+        "away": "Bryant (AR)",
+        "home": "Briarcrest Christian",
+        "as": 57,
+        "hs": 67,
+        "location": "Battle For Nashville"
+      },
+      {
+        "id": "b7",
+        "date": "12-31-2026",
+        "status": "Final",
+        "away": "St. George's",
+        "home": "Brentwood Academy",
+        "as": 69,
+        "hs": 66,
+        "location": "Battle For Nashville"
+      },
+      {
+        "id": "b8",
+        "date": "12-31-2026",
+        "status": "Final",
+        "away": "Providence Christian",
+        "home": "Goodpasture",
+        "as": 72,
+        "hs": 51,
+        "location": "Battle For Nashville"
       }
     ]
   }
