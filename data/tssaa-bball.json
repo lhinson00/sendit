@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-31 19:30 CST",
+  "asOf": "2026-12-31 21:39 CST",
   "sport": "basketball",
   "girls": {
     "games": [
@@ -88,9 +88,11 @@
       {
         "id": "b4",
         "date": "12-31-2026",
-        "status": "7:00 PM",
+        "status": "Final",
         "away": "St. Joseph (CA)",
         "home": "Bartlett",
+        "as": 65,
+        "hs": 66,
         "location": "The Classic Championship"
       },
       {
